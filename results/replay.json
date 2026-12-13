@@ -1,0 +1,3452 @@
+{
+ "hotels": {
+  "City Hotel": {
+   "capacity": 225,
+   "actual_revenue": 5635120.85,
+   "rate": 118.59612503179854,
+   "requests": 25854,
+   "held_at_start": 1886,
+   "band_rates": [
+    59.721513292433535,
+    77.21299846331156,
+    92.94137640986426,
+    110.59224608241438,
+    147.36467130214916
+   ]
+  },
+  "Resort Hotel": {
+   "capacity": 184,
+   "actual_revenue": 4121565.66,
+   "rate": 103.6868667400881,
+   "requests": 12904,
+   "held_at_start": 381,
+   "band_rates": [
+    37.01521882494005,
+    55.67244837758112,
+    73.4792413549753,
+    101.5092501616031,
+    172.07203821656051
+   ]
+  }
+ },
+ "best_possible": {
+  "City Hotel": {
+   "1.0": {
+    "capacity": 225,
+    "best_possible": 5634990.090000027
+   },
+   "0.9": {
+    "capacity": 202,
+    "best_possible": 5423069.270000025
+   },
+   "0.8": {
+    "capacity": 180,
+    "best_possible": 5071435.600000028
+   },
+   "0.7": {
+    "capacity": 158,
+    "best_possible": 4651181.760000021
+   }
+  },
+  "Resort Hotel": {
+   "1.0": {
+    "capacity": 184,
+    "best_possible": 4121493.6800000137
+   },
+   "0.9": {
+    "capacity": 166,
+    "best_possible": 3968955.7300000126
+   },
+   "0.8": {
+    "capacity": 147,
+    "best_possible": 3714668.560000006
+   },
+   "0.7": {
+    "capacity": 129,
+    "best_possible": 3429328.6500000055
+   }
+  }
+ },
+ "grid": [
+  {
+   "hotel": "City Hotel",
+   "x": 1.0,
+   "walk": 0.5,
+   "policies": {
+    "no_overbooking": {
+     "revenue": 5614423.96,
+     "walked": 0.0,
+     "occupancy": 0.8777137631458619,
+     "refused": 62,
+     "revenue_per_night_sold": 116.99397695305174,
+     "nights_with_walks": 0
+    },
+    "fixed_10": {
+     "revenue": 5634820.2648926675,
+     "walked": 2.0,
+     "occupancy": 0.8812071330589849,
+     "refused": 0,
+     "revenue_per_night_sold": 116.95351317751489,
+     "nights_with_walks": 2,
+     "gain": [
+      0.3632840169887519,
+      0.2296775760390679,
+      0.5105719244796764
+     ]
+    },
+    "overbook_model": {
+     "revenue": 5634778.2648926675,
+     "walked": 2.0,
+     "occupancy": 0.8811156835848194,
+     "refused": 4,
+     "revenue_per_night_sold": 116.964779759059,
+     "nights_with_walks": 2,
+     "gain": [
+      0.362535943806197,
+      0.2291728550532257,
+      0.5090733719868752
+     ]
+    },
+    "emsr_b": {
+     "revenue": 5582581.22,
+     "walked": 0.0,
+     "occupancy": 0.8680384087791495,
+     "refused": 205,
+     "revenue_per_night_sold": 117.6270800674252,
+     "nights_with_walks": 0,
+     "gain": [
+      -0.5671595203152413,
+      -0.897163229784875,
+      -0.2728734217773658
+     ]
+    },
+    "network": {
+     "revenue": 5557828.659999999,
+     "walked": 0.0,
+     "occupancy": 0.8656790123456791,
+     "refused": 504,
+     "revenue_per_night_sold": 117.4247038938539,
+     "nights_with_walks": 0,
+     "gain": [
+      -1.0080339568798946,
+      -1.5201193019533434,
+      -0.5526075725804748
+     ],
+     "gain_over_emsr_b": [
+      -0.4433891603998985,
+      -0.706423942504345,
+      -0.1993890559367692
+     ]
+    },
+    "network_no_overbooking": {
+     "revenue": 5555762.659999999,
+     "walked": 0.0,
+     "occupancy": 0.8654229538180156,
+     "refused": 509,
+     "revenue_per_night_sold": 117.41578417904768,
+     "nights_with_walks": 0,
+     "gain": [
+      -1.0448320329553562,
+      -1.555201036790739,
+      -0.594329590833345
+     ]
+    }
+   }
+  },
+  {
+   "hotel": "City Hotel",
+   "x": 1.0,
+   "walk": 1.0,
+   "policies": {
+    "no_overbooking": {
+     "revenue": 5614423.96,
+     "walked": 0.0,
+     "occupancy": 0.8777137631458619,
+     "refused": 62,
+     "revenue_per_night_sold": 116.99397695305174,
+     "nights_with_walks": 0
+    },
+    "fixed_10": {
+     "revenue": 5634701.668767636,
+     "walked": 2.0,
+     "occupancy": 0.8812071330589849,
+     "refused": 0,
+     "revenue_per_night_sold": 116.95105165561718,
+     "nights_with_walks": 2,
+     "gain": [
+      0.36117166982942983,
+      0.22748925158303124,
+      0.5083847857717649
+     ]
+    },
+    "overbook_model": {
+     "revenue": 5634493.648767635,
+     "walked": 2.0,
+     "occupancy": 0.8809693644261546,
+     "refused": 6,
+     "revenue_per_night_sold": 116.97829735643978,
+     "nights_with_walks": 2,
+     "gain": [
+      0.3574665702237967,
+      0.22381620394877233,
+      0.5057403690995627
+     ]
+    },
+    "emsr_b": {
+     "revenue": 5582575.22,
+     "walked": 0.0,
+     "occupancy": 0.8680201188843164,
+     "refused": 207,
+     "revenue_per_night_sold": 117.62943214142733,
+     "nights_with_walks": 0,
+     "gain": [
+      -0.5672663879127571,
+      -0.8971686554432662,
+      -0.2729825589475289
+     ]
+    },
+    "network": {
+     "revenue": 5557822.659999999,
+     "walked": 0.0,
+     "occupancy": 0.8656607224508459,
+     "refused": 505,
+     "revenue_per_night_sold": 117.42705810268328,
+     "nights_with_walks": 0,
+     "gain": [
+      -1.0081408244773993,
+      -1.5202314952046747,
+      -0.5526075725804748
+     ],
+     "gain_over_emsr_b": [
+      -0.443389636942515,
+      -0.7064253896519492,
+      -0.1993890559367692
+     ]
+    },
+    "network_no_overbooking": {
+     "revenue": 5555762.659999999,
+     "walked": 0.0,
+     "occupancy": 0.8654229538180156,
+     "refused": 509,
+     "revenue_per_night_sold": 117.41578417904768,
+     "nights_with_walks": 0,
+     "gain": [
+      -1.0448320329553562,
+      -1.555201036790739,
+      -0.594329590833345
+     ]
+    }
+   }
+  },
+  {
+   "hotel": "City Hotel",
+   "x": 1.0,
+   "walk": 2.0,
+   "policies": {
+    "no_overbooking": {
+     "revenue": 5614423.96,
+     "walked": 0.0,
+     "occupancy": 0.8777137631458619,
+     "refused": 62,
+     "revenue_per_night_sold": 116.99397695305174,
+     "nights_with_walks": 0
+    },
+    "fixed_10": {
+     "revenue": 5634464.476517572,
+     "walked": 2.0,
+     "occupancy": 0.8812071330589849,
+     "refused": 0,
+     "revenue_per_night_sold": 116.94612861182175,
+     "nights_with_walks": 2,
+     "gain": [
+      0.3569469755107635,
+      0.22249192617075308,
+      0.5025022596477458
+     ]
+    },
+    "overbook_model": {
+     "revenue": 5633960.31748445,
+     "walked": 1.0,
+     "occupancy": 0.8808413351623229,
+     "refused": 12,
+     "revenue_per_night_sold": 116.98422586138807,
+     "nights_with_walks": 1,
+     "gain": [
+      0.3479672647387577,
+      0.21322662875431664,
+      0.49612157864731343
+     ]
+    },
+    "emsr_b": {
+     "revenue": 5582557.22,
+     "walked": 0.0,
+     "occupancy": 0.8679652491998171,
+     "refused": 209,
+     "revenue_per_night_sold": 117.63648895819284,
+     "nights_with_walks": 0,
+     "gain": [
+      -0.5675869907052822,
+      -0.8978136331225064,
+      -0.2733845105522918
+     ]
+    },
+    "network": {
+     "revenue": 5557822.659999999,
+     "walked": 0.0,
+     "occupancy": 0.8656607224508459,
+     "refused": 506,
+     "revenue_per_night_sold": 117.42705810268328,
+     "nights_with_walks": 0,
+     "gain": [
+      -1.0081408244773993,
+      -1.5202314952046747,
+      -0.5526075725804748
+     ],
+     "gain_over_emsr_b": [
+      -0.44306863369687477,
+      -0.7064253896519492,
+      -0.19928570221885514
+     ]
+    },
+    "network_no_overbooking": {
+     "revenue": 5555762.659999999,
+     "walked": 0.0,
+     "occupancy": 0.8654229538180156,
+     "refused": 509,
+     "revenue_per_night_sold": 117.41578417904768,
+     "nights_with_walks": 0,
+     "gain": [
+      -1.0448320329553562,
+      -1.555201036790739,
+      -0.594329590833345
+     ]
+    }
+   }
+  },
+  {
+   "hotel": "City Hotel",
+   "x": 1.0,
+   "walk": 4.0,
+   "policies": {
+    "no_overbooking": {
+     "revenue": 5614423.96,
+     "walked": 0.0,
+     "occupancy": 0.8777137631458619,
+     "refused": 62,
+     "revenue_per_night_sold": 116.99397695305174,
+     "nights_with_walks": 0
+    },
+    "fixed_10": {
+     "revenue": 5633990.092017445,
+     "walked": 2.0,
+     "occupancy": 0.8812071330589849,
+     "refused": 0,
+     "revenue_per_night_sold": 116.9362825242309,
+     "nights_with_walks": 2,
+     "gain": [
+      0.348497586873453,
+      0.21540259788077665,
+      0.49537929454522406
+     ]
+    },
+    "overbook_model": {
+     "revenue": 5630217.130000001,
+     "walked": 0.0,
+     "occupancy": 0.87946959304984,
+     "refused": 37,
+     "revenue_per_night_sold": 117.08884537797651,
+     "nights_with_walks": 0,
+     "gain": [
+      0.2812963558242121,
+      0.15301146119960363,
+      0.4226790821275458
+     ]
+    },
+    "emsr_b": {
+     "revenue": 5581468.22,
+     "walked": 0.0,
+     "occupancy": 0.8675262917238227,
+     "refused": 216,
+     "revenue_per_night_sold": 117.6730523697082,
+     "nights_with_walks": 0,
+     "gain": [
+      -0.5869834596530898,
+      -0.912548789412525,
+      -0.29726218918278385
+     ]
+    },
+    "network": {
+     "revenue": 5556915.659999999,
+     "walked": 0.0,
+     "occupancy": 0.8654778235025148,
+     "refused": 510,
+     "revenue_per_night_sold": 117.43270625528316,
+     "nights_with_walks": 0,
+     "gain": [
+      -1.0242956429674543,
+      -1.5356670245523811,
+      -0.5712106835635843
+     ],
+     "gain_over_emsr_b": [
+      -0.4398942900368352,
+      -0.6990181906477072,
+      -0.20056639458490344
+     ]
+    },
+    "network_no_overbooking": {
+     "revenue": 5555762.659999999,
+     "walked": 0.0,
+     "occupancy": 0.8654229538180156,
+     "refused": 509,
+     "revenue_per_night_sold": 117.41578417904768,
+     "nights_with_walks": 0,
+     "gain": [
+      -1.0448320329553562,
+      -1.555201036790739,
+      -0.594329590833345
+     ]
+    }
+   }
+  },
+  {
+   "hotel": "City Hotel",
+   "x": 0.9,
+   "walk": 0.5,
+   "policies": {
+    "no_overbooking": {
+     "revenue": 5118212.720000001,
+     "walked": 0.0,
+     "occupancy": 0.9028643605101251,
+     "refused": 1508,
+     "revenue_per_night_sold": 115.48835055733564,
+     "nights_with_walks": 0
+    },
+    "fixed_10": {
+     "revenue": 5188646.99644725,
+     "walked": 2090.0,
+     "occupancy": 0.9285539665077619,
+     "refused": 178,
+     "revenue_per_night_sold": 113.83854398839927,
+     "nights_with_walks": 156,
+     "gain": [
+      1.3761498456681842,
+      0.6988075136980915,
+      2.046947425487948
+     ]
+    },
+    "overbook_model": {
+     "revenue": 5233761.475200437,
+     "walked": 1049.0,
+     "occupancy": 0.9252943812899809,
+     "refused": 854,
+     "revenue_per_night_sold": 115.23286455449123,
+     "nights_with_walks": 146,
+     "gain": [
+      2.257599703680091,
+      1.6984440601776951,
+      2.796093770667824
+     ]
+    },
+    "emsr_b": {
+     "revenue": 5298584.512474759,
+     "walked": 193.0,
+     "occupancy": 0.912296785234079,
+     "refused": 1166,
+     "revenue_per_night_sold": 118.32215699682362,
+     "nights_with_walks": 61,
+     "gain": [
+      3.524116763844809,
+      2.9014279396917244,
+      4.071654734888057
+     ]
+    },
+    "network": {
+     "revenue": 5294593.044155938,
+     "walked": 241.0,
+     "occupancy": 0.9147414741474147,
+     "refused": 1721,
+     "revenue_per_night_sold": 117.91704069298986,
+     "nights_with_walks": 71,
+     "gain": [
+      3.4461311751797785,
+      2.77768704928417,
+      4.048442747043261
+     ],
+     "gain_over_emsr_b": [
+      -0.07533084183942718,
+      -0.3993285623368528,
+      0.22726301168806862
+     ]
+    },
+    "network_no_overbooking": {
+     "revenue": 5194103.609999999,
+     "walked": 0.0,
+     "occupancy": 0.9000733406674001,
+     "refused": 1970,
+     "revenue_per_night_sold": 117.56419297888232,
+     "nights_with_walks": 0,
+     "gain": [
+      1.4827615449324094,
+      1.03091712509304,
+      1.949732128838348
+     ]
+    }
+   }
+  },
+  {
+   "hotel": "City Hotel",
+   "x": 0.9,
+   "walk": 1.0,
+   "policies": {
+    "no_overbooking": {
+     "revenue": 5118212.720000001,
+     "walked": 0.0,
+     "occupancy": 0.9028643605101251,
+     "refused": 1508,
+     "revenue_per_night_sold": 115.48835055733564,
+     "nights_with_walks": 0
+    },
+    "fixed_10": {
+     "revenue": 5064714.04578902,
+     "walked": 2090.0,
+     "occupancy": 0.9285539665077619,
+     "refused": 178,
+     "revenue_per_night_sold": 111.11946391515873,
+     "nights_with_walks": 156,
+     "gain": [
+      -1.0452608583837897,
+      -1.925867730452864,
+      -0.12699364790298984
+     ]
+    },
+    "overbook_model": {
+     "revenue": 5196546.425186006,
+     "walked": 729.0,
+     "occupancy": 0.9233793749745345,
+     "refused": 1021,
+     "revenue_per_night_sold": 114.6507760658799,
+     "nights_with_walks": 136,
+     "gain": [
+      1.530489439798144,
+      0.9178990637466894,
+      2.1159891712423997
+     ]
+    },
+    "emsr_b": {
+     "revenue": 5287143.727578698,
+     "walked": 192.0,
+     "occupancy": 0.9122560404188567,
+     "refused": 1169,
+     "revenue_per_night_sold": 118.07194728731544,
+     "nights_with_walks": 61,
+     "gain": [
+      3.3005859041102426,
+      2.671885103526121,
+      3.8594382711187194
+     ]
+    },
+    "network": {
+     "revenue": 5280659.140481619,
+     "walked": 202.0,
+     "occupancy": 0.914008067473414,
+     "refused": 1751,
+     "revenue_per_night_sold": 117.70108415204768,
+     "nights_with_walks": 65,
+     "gain": [
+      3.173889585457057,
+      2.479912301455292,
+      3.7881368191245537
+     ],
+     "gain_over_emsr_b": [
+      -0.12264820915031116,
+      -0.4716667697638069,
+      0.1913390217631378
+     ]
+    },
+    "network_no_overbooking": {
+     "revenue": 5194103.609999999,
+     "walked": 0.0,
+     "occupancy": 0.9000733406674001,
+     "refused": 1970,
+     "revenue_per_night_sold": 117.56419297888232,
+     "nights_with_walks": 0,
+     "gain": [
+      1.4827615449324094,
+      1.03091712509304,
+      1.949732128838348
+     ]
+    }
+   }
+  },
+  {
+   "hotel": "City Hotel",
+   "x": 0.9,
+   "walk": 2.0,
+   "policies": {
+    "no_overbooking": {
+     "revenue": 5118212.720000001,
+     "walked": 0.0,
+     "occupancy": 0.9028643605101251,
+     "refused": 1508,
+     "revenue_per_night_sold": 115.48835055733564,
+     "nights_with_walks": 0
+    },
+    "fixed_10": {
+     "revenue": 4816848.144472562,
+     "walked": 2090.0,
+     "occupancy": 0.9285539665077619,
+     "refused": 178,
+     "revenue_per_night_sold": 105.68130376867772,
+     "nights_with_walks": 156,
+     "gain": [
+      -5.888082266487727,
+      -7.348397175212086,
+      -4.335601303031484
+     ]
+    },
+    "overbook_model": {
+     "revenue": 5180725.839997503,
+     "walked": 367.0,
+     "occupancy": 0.9207105895774763,
+     "refused": 1209,
+     "revenue_per_night_sold": 114.63304509442632,
+     "nights_with_walks": 99,
+     "gain": [
+      1.22138573399313,
+      0.5816405133565866,
+      1.8455729937604421
+     ]
+    },
+    "emsr_b": {
+     "revenue": 5274211.67393436,
+     "walked": 140.0,
+     "occupancy": 0.9112577924459113,
+     "refused": 1221,
+     "revenue_per_night_sold": 117.91217692676861,
+     "nights_with_walks": 44,
+     "gain": [
+      3.0479185307163092,
+      2.363462071221794,
+      3.6552818348569893
+     ]
+    },
+    "network": {
+     "revenue": 5263035.573189633,
+     "walked": 119.0,
+     "occupancy": 0.9114615165220226,
+     "refused": 1805,
+     "revenue_per_night_sold": 117.63602085806063,
+     "nights_with_walks": 39,
+     "gain": [
+      2.8295590885412114,
+      2.089486848496744,
+      3.498560545872483
+     ],
+     "gain_over_emsr_b": [
+      -0.21190087610553077,
+      -0.5715864923227562,
+      0.1366079363971468
+     ]
+    },
+    "network_no_overbooking": {
+     "revenue": 5194103.609999999,
+     "walked": 0.0,
+     "occupancy": 0.9000733406674001,
+     "refused": 1970,
+     "revenue_per_night_sold": 117.56419297888232,
+     "nights_with_walks": 0,
+     "gain": [
+      1.4827615449324094,
+      1.03091712509304,
+      1.949732128838348
+     ]
+    }
+   }
+  },
+  {
+   "hotel": "City Hotel",
+   "x": 0.9,
+   "walk": 4.0,
+   "policies": {
+    "no_overbooking": {
+     "revenue": 5118212.720000001,
+     "walked": 0.0,
+     "occupancy": 0.9028643605101251,
+     "refused": 1508,
+     "revenue_per_night_sold": 115.48835055733564,
+     "nights_with_walks": 0
+    },
+    "fixed_10": {
+     "revenue": 4321116.341839643,
+     "walked": 2090.0,
+     "occupancy": 0.9285539665077619,
+     "refused": 178,
+     "revenue_per_night_sold": 94.80498347571564,
+     "nights_with_walks": 156,
+     "gain": [
+      -15.57372508269561,
+      -18.303095925555443,
+      -12.617502599758819
+     ]
+    },
+    "overbook_model": {
+     "revenue": 5184522.878008108,
+     "walked": 112.0,
+     "occupancy": 0.9153730187833599,
+     "refused": 1406,
+     "revenue_per_night_sold": 115.38598054856467,
+     "nights_with_walks": 37,
+     "gain": [
+      1.2955725296252885,
+      0.6320964745453284,
+      1.8823108127805963
+     ]
+    },
+    "emsr_b": {
+     "revenue": 5259968.072044393,
+     "walked": 50.0,
+     "occupancy": 0.9074277798150185,
+     "refused": 1312,
+     "revenue_per_night_sold": 118.0900739087691,
+     "nights_with_walks": 17,
+     "gain": [
+      2.7696260354804547,
+      2.0198626576078182,
+      3.4225375761584442
+     ]
+    },
+    "network": {
+     "revenue": 5243990.5906927455,
+     "walked": 50.0,
+     "occupancy": 0.9075500142606854,
+     "refused": 1888,
+     "revenue_per_night_sold": 117.71551114960819,
+     "nights_with_walks": 17,
+     "gain": [
+      2.4574568814081044,
+      1.6917887198772181,
+      3.144829205779774
+     ],
+     "gain_over_emsr_b": [
+      -0.3037562421065676,
+      -0.6718899065701645,
+      0.0470518694386191
+     ]
+    },
+    "network_no_overbooking": {
+     "revenue": 5194103.609999999,
+     "walked": 0.0,
+     "occupancy": 0.9000733406674001,
+     "refused": 1970,
+     "revenue_per_night_sold": 117.56419297888232,
+     "nights_with_walks": 0,
+     "gain": [
+      1.4827615449324094,
+      1.03091712509304,
+      1.949732128838348
+     ]
+    }
+   }
+  },
+  {
+   "hotel": "City Hotel",
+   "x": 0.8,
+   "walk": 0.5,
+   "policies": {
+    "no_overbooking": {
+     "revenue": 4579613.890000001,
+     "walked": 0.0,
+     "occupancy": 0.9174211248285322,
+     "refused": 3268,
+     "revenue_per_night_sold": 114.12514678030304,
+     "nights_with_walks": 0
+    },
+    "fixed_10": {
+     "revenue": 4619708.836397222,
+     "walked": 2212.0,
+     "occupancy": 0.9459990855052582,
+     "refused": 1800,
+     "revenue_per_night_sold": 111.64649901873513,
+     "nights_with_walks": 167,
+     "gain": [
+      0.8755093193505425,
+      0.010825544529224358,
+      1.780232048535842
+     ]
+    },
+    "overbook_model": {
+     "revenue": 4653373.434986282,
+     "walked": 1942.0,
+     "occupancy": 0.9449702789208961,
+     "refused": 2425,
+     "revenue_per_night_sold": 112.58252328614623,
+     "nights_with_walks": 172,
+     "gain": [
+      1.610606194276376,
+      0.7836951205561532,
+      2.4999200908230175
+     ]
+    },
+    "emsr_b": {
+     "revenue": 4846236.036287162,
+     "walked": 497.0,
+     "occupancy": 0.9345679012345679,
+     "refused": 2756,
+     "revenue_per_night_sold": 118.55364832641426,
+     "nights_with_walks": 105,
+     "gain": [
+      5.821935051541249,
+      4.878386704599488,
+      6.6851263522805
+     ]
+    },
+    "network": {
+     "revenue": 4877587.173922572,
+     "walked": 492.0,
+     "occupancy": 0.9391403749428441,
+     "refused": 3547,
+     "revenue_per_night_sold": 118.73964589129393,
+     "nights_with_walks": 115,
+     "gain": [
+      6.506515419852832,
+      5.522042940492851,
+      7.431345854205848
+     ],
+     "gain_over_emsr_b": [
+      0.6469172652892263,
+      0.29860538845165374,
+      1.0040009756590962
+     ]
+    },
+    "network_no_overbooking": {
+     "revenue": 4738805.890000001,
+     "walked": 0.0,
+     "occupancy": 0.9194787379972565,
+     "refused": 3841,
+     "revenue_per_night_sold": 117.82798473320405,
+     "nights_with_walks": 0,
+     "gain": [
+      3.4761009077121097,
+      2.6545683296883174,
+      4.307653514752603
+     ]
+    }
+   }
+  },
+  {
+   "hotel": "City Hotel",
+   "x": 0.8,
+   "walk": 1.0,
+   "policies": {
+    "no_overbooking": {
+     "revenue": 4579613.890000001,
+     "walked": 0.0,
+     "occupancy": 0.9174211248285322,
+     "refused": 3268,
+     "revenue_per_night_sold": 114.12514678030304,
+     "nights_with_walks": 0
+    },
+    "fixed_10": {
+     "revenue": 4488541.522112053,
+     "walked": 2212.0,
+     "occupancy": 0.9459990855052582,
+     "refused": 1800,
+     "revenue_per_night_sold": 108.47652187423397,
+     "nights_with_walks": 167,
+     "gain": [
+      -1.9886472981229364,
+      -3.11220731218744,
+      -0.8177848751227395
+     ]
+    },
+    "overbook_model": {
+     "revenue": 4604466.024740497,
+     "walked": 1275.0,
+     "occupancy": 0.9426840420667582,
+     "refused": 2729,
+     "revenue_per_night_sold": 111.66944012660967,
+     "nights_with_walks": 163,
+     "gain": [
+      0.5426687781422634,
+      -0.35052382410457744,
+      1.4858777289408334
+     ]
+    },
+    "emsr_b": {
+     "revenue": 4817055.81635953,
+     "walked": 496.0,
+     "occupancy": 0.9345907636031093,
+     "refused": 2759,
+     "revenue_per_night_sold": 117.83692889648793,
+     "nights_with_walks": 104,
+     "gain": [
+      5.184758629499431,
+      4.165922985039047,
+      6.117194318532449
+     ]
+    },
+    "network": {
+     "revenue": 4852517.626822356,
+     "walked": 416.0,
+     "occupancy": 0.9386374028349338,
+     "refused": 3579,
+     "revenue_per_night_sold": 118.19265458939877,
+     "nights_with_walks": 105,
+     "gain": [
+      5.959099246734878,
+      4.885769694290035,
+      6.9520307270270685
+     ],
+     "gain_over_emsr_b": [
+      0.7361718820527496,
+      0.3575968201032059,
+      1.1284413171484782
+     ]
+    },
+    "network_no_overbooking": {
+     "revenue": 4738805.890000001,
+     "walked": 0.0,
+     "occupancy": 0.9194787379972565,
+     "refused": 3841,
+     "revenue_per_night_sold": 117.82798473320405,
+     "nights_with_walks": 0,
+     "gain": [
+      3.4761009077121097,
+      2.6545683296883174,
+      4.307653514752603
+     ]
+    }
+   }
+  },
+  {
+   "hotel": "City Hotel",
+   "x": 0.8,
+   "walk": 2.0,
+   "policies": {
+    "no_overbooking": {
+     "revenue": 4579613.890000001,
+     "walked": 0.0,
+     "occupancy": 0.9174211248285322,
+     "refused": 3268,
+     "revenue_per_night_sold": 114.12514678030304,
+     "nights_with_walks": 0
+    },
+    "fixed_10": {
+     "revenue": 4226206.893541714,
+     "walked": 2212.0,
+     "occupancy": 0.9459990855052582,
+     "refused": 1800,
+     "revenue_per_night_sold": 102.13656758523163,
+     "nights_with_walks": 167,
+     "gain": [
+      -7.716960533069884,
+      -9.450277631424306,
+      -5.8997826032122305
+     ]
+    },
+    "overbook_model": {
+     "revenue": 4583808.350514964,
+     "walked": 668.0,
+     "occupancy": 0.9395747599451303,
+     "refused": 3038,
+     "revenue_per_night_sold": 111.53632504842116,
+     "nights_with_walks": 127,
+     "gain": [
+      0.09158982865613563,
+      -0.988935235524469,
+      1.1920051711694963
+     ]
+    },
+    "emsr_b": {
+     "revenue": 4785887.192847577,
+     "walked": 367.0,
+     "occupancy": 0.9335619570187471,
+     "refused": 2830,
+     "revenue_per_night_sold": 117.2034871148449,
+     "nights_with_walks": 88,
+     "gain": [
+      4.504163621697299,
+      3.373817015815123,
+      5.502881493259047
+     ]
+    },
+    "network": {
+     "revenue": 4820236.587519714,
+     "walked": 275.0,
+     "occupancy": 0.9359625057155921,
+     "refused": 3677,
+     "revenue_per_night_sold": 117.74192304452268,
+     "nights_with_walks": 80,
+     "gain": [
+      5.254213636768257,
+      4.0016412002165245,
+      6.372226277487059
+     ],
+     "gain_over_emsr_b": [
+      0.7177226141784399,
+      0.2718122171841536,
+      1.181224805900309
+     ]
+    },
+    "network_no_overbooking": {
+     "revenue": 4738805.890000001,
+     "walked": 0.0,
+     "occupancy": 0.9194787379972565,
+     "refused": 3841,
+     "revenue_per_night_sold": 117.82798473320405,
+     "nights_with_walks": 0,
+     "gain": [
+      3.4761009077121097,
+      2.6545683296883174,
+      4.307653514752603
+     ]
+    }
+   }
+  },
+  {
+   "hotel": "City Hotel",
+   "x": 0.8,
+   "walk": 4.0,
+   "policies": {
+    "no_overbooking": {
+     "revenue": 4579613.890000001,
+     "walked": 0.0,
+     "occupancy": 0.9174211248285322,
+     "refused": 3268,
+     "revenue_per_night_sold": 114.12514678030304,
+     "nights_with_walks": 0
+    },
+    "fixed_10": {
+     "revenue": 3701537.6364010386,
+     "walked": 2212.0,
+     "occupancy": 0.9459990855052582,
+     "refused": 1800,
+     "revenue_per_night_sold": 89.45665900722699,
+     "nights_with_walks": 167,
+     "gain": [
+      -19.173587002963732,
+      -22.252442829776584,
+      -15.919088647999583
+     ]
+    },
+    "overbook_model": {
+     "revenue": 4607434.875951095,
+     "walked": 210.0,
+     "occupancy": 0.9326245999085505,
+     "refused": 3341,
+     "revenue_per_night_sold": 112.94670350185312,
+     "nights_with_walks": 57,
+     "gain": [
+      0.6074963221647023,
+      -0.40352333110859867,
+      1.5716201689374716
+     ]
+    },
+    "emsr_b": {
+     "revenue": 4774928.498593345,
+     "walked": 129.0,
+     "occupancy": 0.9282807498856882,
+     "refused": 3024,
+     "revenue_per_night_sold": 117.60038663629153,
+     "nights_with_walks": 32,
+     "gain": [
+      4.26487064815293,
+      3.109353344712144,
+      5.2729870373601475
+     ]
+    },
+    "network": {
+     "revenue": 4806233.316477328,
+     "walked": 99.0,
+     "occupancy": 0.9308870598994056,
+     "refused": 3789,
+     "revenue_per_night_sold": 118.03996651220197,
+     "nights_with_walks": 25,
+     "gain": [
+      4.948439582912667,
+      3.5232718210759644,
+      6.177864119010203
+     ],
+     "gain_over_emsr_b": [
+      0.655608097444893,
+      0.17232617957706808,
+      1.1831429266902294
+     ]
+    },
+    "network_no_overbooking": {
+     "revenue": 4738805.890000001,
+     "walked": 0.0,
+     "occupancy": 0.9194787379972565,
+     "refused": 3841,
+     "revenue_per_night_sold": 117.82798473320405,
+     "nights_with_walks": 0,
+     "gain": [
+      3.4761009077121097,
+      2.6545683296883174,
+      4.307653514752603
+     ]
+    }
+   }
+  },
+  {
+   "hotel": "City Hotel",
+   "x": 0.7,
+   "walk": 0.5,
+   "policies": {
+    "no_overbooking": {
+     "revenue": 4045698.421535723,
+     "walked": 3.0,
+     "occupancy": 0.9302234724175653,
+     "refused": 5069,
+     "revenue_per_night_sold": 113.27729025719509,
+     "nights_with_walks": 3
+    },
+    "fixed_10": {
+     "revenue": 4071011.620149033,
+     "walked": 1916.0,
+     "occupancy": 0.959941657550659,
+     "refused": 3786,
+     "revenue_per_night_sold": 110.45722867780098,
+     "nights_with_walks": 181,
+     "gain": [
+      0.6256817976981521,
+      -0.2002442602446838,
+      1.5128882337173013
+     ]
+    },
+    "overbook_model": {
+     "revenue": 4061558.9204647113,
+     "walked": 2396.0,
+     "occupancy": 0.9612699901026203,
+     "refused": 4366,
+     "revenue_per_night_sold": 110.04847103434881,
+     "nights_with_walks": 190,
+     "gain": [
+      0.3920336435499161,
+      -0.6508358510811321,
+      1.535676895501079
+     ]
+    },
+    "emsr_b": {
+     "revenue": 4365028.703862546,
+     "walked": 674.0,
+     "occupancy": 0.9528311715372193,
+     "refused": 4775,
+     "revenue_per_night_sold": 119.31850050194205,
+     "nights_with_walks": 133,
+     "gain": [
+      7.893081714321326,
+      6.560710897078498,
+      9.146785955320029
+     ]
+    },
+    "network": {
+     "revenue": 4419994.380762337,
+     "walked": 629.0,
+     "occupancy": 0.9572589467104234,
+     "refused": 5564,
+     "revenue_per_night_sold": 120.2621386216727,
+     "nights_with_walks": 138,
+     "gain": [
+      9.251701936906453,
+      7.858647756055111,
+      10.555782299687287
+     ],
+     "gain_over_emsr_b": [
+      1.259228303611204,
+      0.7684743324583104,
+      1.7216905202405137
+     ]
+    },
+    "network_no_overbooking": {
+     "revenue": 4279517.10210176,
+     "walked": 3.0,
+     "occupancy": 0.9355628483617232,
+     "refused": 5785,
+     "revenue_per_night_sold": 119.14023112755457,
+     "nights_with_walks": 3,
+     "gain": [
+      5.779439201928471,
+      4.633633527459736,
+      6.87467023131341
+     ]
+    }
+   }
+  },
+  {
+   "hotel": "City Hotel",
+   "x": 0.7,
+   "walk": 1.0,
+   "policies": {
+    "no_overbooking": {
+     "revenue": 4045520.527348175,
+     "walked": 3.0,
+     "occupancy": 0.9302234724175653,
+     "refused": 5069,
+     "revenue_per_night_sold": 113.27230931956251,
+     "nights_with_walks": 3
+    },
+    "fixed_10": {
+     "revenue": 3957396.5323685706,
+     "walked": 1916.0,
+     "occupancy": 0.959941657550659,
+     "refused": 3786,
+     "revenue_per_night_sold": 107.37455318994385,
+     "nights_with_walks": 181,
+     "gain": [
+      -2.1783104147878207,
+      -3.250994766289488,
+      -0.9737598203144161
+     ]
+    },
+    "overbook_model": {
+     "revenue": 4013741.306093517,
+     "walked": 1521.0,
+     "occupancy": 0.958404959108194,
+     "refused": 4733,
+     "revenue_per_night_sold": 109.07794945494244,
+     "nights_with_walks": 175,
+     "gain": [
+      -0.7855409715468498,
+      -1.9343667930014763,
+      0.40574684034999703
+     ]
+    },
+    "emsr_b": {
+     "revenue": 4325016.755295938,
+     "walked": 674.0,
+     "occupancy": 0.9528051258009064,
+     "refused": 4776,
+     "revenue_per_night_sold": 118.22800162090476,
+     "nights_with_walks": 133,
+     "gain": [
+      6.9087828391510175,
+      5.509571003685736,
+      8.230659950509871
+     ]
+    },
+    "network": {
+     "revenue": 4382254.817385107,
+     "walked": 557.0,
+     "occupancy": 0.9565817575662864,
+     "refused": 5606,
+     "revenue_per_night_sold": 119.31970532265383,
+     "nights_with_walks": 131,
+     "gain": [
+      8.323633207656966,
+      6.760716554167668,
+      9.781485090860105
+     ],
+     "gain_over_emsr_b": [
+      1.3234182739080058,
+      0.8243494804842666,
+      1.7932672604899575
+     ]
+    },
+    "network_no_overbooking": {
+     "revenue": 4279339.207914213,
+     "walked": 3.0,
+     "occupancy": 0.9355628483617232,
+     "refused": 5785,
+     "revenue_per_night_sold": 119.13527861676539,
+     "nights_with_walks": 3,
+     "gain": [
+      5.779693341941949,
+      4.631279272123487,
+      6.872687962608133
+     ]
+    }
+   }
+  },
+  {
+   "hotel": "City Hotel",
+   "x": 0.7,
+   "walk": 2.0,
+   "policies": {
+    "no_overbooking": {
+     "revenue": 4045164.7389730797,
+     "walked": 3.0,
+     "occupancy": 0.9302234724175653,
+     "refused": 5069,
+     "revenue_per_night_sold": 113.26234744429735,
+     "nights_with_walks": 3
+    },
+    "fixed_10": {
+     "revenue": 3730166.3568076435,
+     "walked": 1916.0,
+     "occupancy": 0.959941657550659,
+     "refused": 3786,
+     "revenue_per_night_sold": 101.20920221422953,
+     "nights_with_walks": 181,
+     "gain": [
+      -7.787034706660744,
+      -9.461038606251222,
+      -5.940012008252237
+     ]
+    },
+    "overbook_model": {
+     "revenue": 4002389.7588393316,
+     "walked": 762.0,
+     "occupancy": 0.9545241443975622,
+     "refused": 5067,
+     "revenue_per_night_sold": 109.21168300696714,
+     "nights_with_walks": 138,
+     "gain": [
+      -1.0574348115327203,
+      -2.456760529013326,
+      0.3357629508219379
+     ]
+    },
+    "emsr_b": {
+     "revenue": 4289595.830238852,
+     "walked": 493.0,
+     "occupancy": 0.9510079699953118,
+     "refused": 4910,
+     "revenue_per_night_sold": 117.48133076544934,
+     "nights_with_walks": 101,
+     "gain": [
+      6.04254973625189,
+      4.458181155517122,
+      7.465270140293104
+     ]
+    },
+    "network": {
+     "revenue": 4350815.627084406,
+     "walked": 350.0,
+     "occupancy": 0.9538209095171121,
+     "refused": 5716,
+     "revenue_per_night_sold": 118.80657620175326,
+     "nights_with_walks": 93,
+     "gain": [
+      7.555956502006889,
+      5.8538252936332285,
+      9.148581182983774
+     ],
+     "gain_over_emsr_b": [
+      1.4271693480769176,
+      0.8449198757426291,
+      1.9893655673466293
+     ]
+    },
+    "network_no_overbooking": {
+     "revenue": 4278983.419539117,
+     "walked": 3.0,
+     "occupancy": 0.9355628483617232,
+     "refused": 5785,
+     "revenue_per_night_sold": 119.125373595187,
+     "nights_with_walks": 3,
+     "gain": [
+      5.780201689026776,
+      4.630644931956607,
+      6.871123590028109
+     ]
+    }
+   }
+  },
+  {
+   "hotel": "City Hotel",
+   "x": 0.7,
+   "walk": 4.0,
+   "policies": {
+    "no_overbooking": {
+     "revenue": 4044453.1622228893,
+     "walked": 3.0,
+     "occupancy": 0.9302234724175653,
+     "refused": 5069,
+     "revenue_per_night_sold": 113.24242369376702,
+     "nights_with_walks": 3
+    },
+    "fixed_10": {
+     "revenue": 3275706.005685792,
+     "walked": 1916.0,
+     "occupancy": 0.959941657550659,
+     "refused": 3786,
+     "revenue_per_night_sold": 88.87850026280096,
+     "nights_with_walks": 181,
+     "gain": [
+      -19.007443669209977,
+      -21.97141287728698,
+      -15.797040638327331
+     ]
+    },
+    "overbook_model": {
+     "revenue": 4055202.191556894,
+     "walked": 232.0,
+     "occupancy": 0.9471532010209929,
+     "refused": 5331,
+     "revenue_per_night_sold": 111.51387849737094,
+     "nights_with_walks": 63,
+     "gain": [
+      0.2657721304428984,
+      -1.1134895802475784,
+      1.5556165715705468
+     ]
+    },
+    "emsr_b": {
+     "revenue": 4287239.007517206,
+     "walked": 175.0,
+     "occupancy": 0.944809084752826,
+     "refused": 5116,
+     "revenue_per_night_sold": 118.18715389434061,
+     "nights_with_walks": 47,
+     "gain": [
+      6.0029337850182385,
+      4.4989505721437615,
+      7.361009581893894
+     ]
+    },
+    "network": {
+     "revenue": 4336708.634472684,
+     "walked": 128.0,
+     "occupancy": 0.9471792467573059,
+     "refused": 5880,
+     "revenue_per_night_sold": 119.25173608515327,
+     "nights_with_walks": 39,
+     "gain": [
+      7.226081265561413,
+      5.436496459624508,
+      8.774039993564585
+     ],
+     "gain_over_emsr_b": [
+      1.153880781284622,
+      0.5759086854007522,
+      1.7270396773182652
+     ]
+    },
+    "network_no_overbooking": {
+     "revenue": 4278271.842788926,
+     "walked": 3.0,
+     "occupancy": 0.9355628483617232,
+     "refused": 5785,
+     "revenue_per_night_sold": 119.10556355203025,
+     "nights_with_walks": 3,
+     "gain": [
+      5.7812186515105335,
+      4.628455806824362,
+      6.868467185724015
+     ]
+    }
+   }
+  },
+  {
+   "hotel": "Resort Hotel",
+   "x": 1.0,
+   "walk": 0.5,
+   "policies": {
+    "no_overbooking": {
+     "revenue": 4092588.76,
+     "walked": 0.0,
+     "occupancy": 0.8569064233315441,
+     "refused": 43,
+     "revenue_per_night_sold": 106.81705799446677,
+     "nights_with_walks": 0
+    },
+    "fixed_10": {
+     "revenue": 4121082.1988089355,
+     "walked": 2.0,
+     "occupancy": 0.8619833601717659,
+     "refused": 0,
+     "revenue_per_night_sold": 106.92722552110571,
+     "nights_with_walks": 2,
+     "gain": [
+      0.6962204237920044,
+      0.3062682204296102,
+      1.1518973683520772
+     ]
+    },
+    "overbook_model": {
+     "revenue": 4121052.3577558193,
+     "walked": 1.0,
+     "occupancy": 0.8619609948112363,
+     "refused": 2,
+     "revenue_per_night_sold": 106.92922568126153,
+     "nights_with_walks": 1,
+     "gain": [
+      0.6954912752049847,
+      0.3066669389248744,
+      1.1526747630444167
+     ]
+    },
+    "emsr_b": {
+     "revenue": 4083582.17,
+     "walked": 0.0,
+     "occupancy": 0.8446725711218465,
+     "refused": 140,
+     "revenue_per_night_sold": 108.12566976460931,
+     "nights_with_walks": 0,
+     "gain": [
+      -0.22007073097664032,
+      -0.712538599457086,
+      0.23932706737700218
+     ]
+    },
+    "network": {
+     "revenue": 4098384.55,
+     "walked": 0.0,
+     "occupancy": 0.8508006799069602,
+     "refused": 212,
+     "revenue_per_night_sold": 107.73598354407086,
+     "nights_with_walks": 0,
+     "gain": [
+      0.14161672085519772,
+      -0.3412163131445589,
+      0.5610241918545656
+     ],
+     "gain_over_emsr_b": [
+      0.3624851756074632,
+      0.10601274212658218,
+      0.6286803261544188
+     ]
+    },
+    "network_no_overbooking": {
+     "revenue": 4083345.3099999996,
+     "walked": 0.0,
+     "occupancy": 0.8483628556092324,
+     "refused": 227,
+     "revenue_per_night_sold": 107.64909074132657,
+     "nights_with_walks": 0,
+     "gain": [
+      -0.2258582658082653,
+      -0.5821525915731726,
+      0.07601648660648895
+     ]
+    }
+   }
+  },
+  {
+   "hotel": "Resort Hotel",
+   "x": 1.0,
+   "walk": 1.0,
+   "policies": {
+    "no_overbooking": {
+     "revenue": 4092588.76,
+     "walked": 0.0,
+     "occupancy": 0.8569064233315441,
+     "refused": 43,
+     "revenue_per_night_sold": 106.81705799446677,
+     "nights_with_walks": 0
+    },
+    "fixed_10": {
+     "revenue": 4120978.5119421957,
+     "walked": 2.0,
+     "occupancy": 0.8619833601717659,
+     "refused": 0,
+     "revenue_per_night_sold": 106.92453522073106,
+     "nights_with_walks": 2,
+     "gain": [
+      0.693686896168777,
+      0.3033582237589816,
+      1.15072512674328
+     ]
+    },
+    "overbook_model": {
+     "revenue": 4120752.5143224485,
+     "walked": 1.0,
+     "occupancy": 0.8618491680085884,
+     "refused": 4,
+     "revenue_per_night_sold": 106.93531891325934,
+     "nights_with_walks": 1,
+     "gain": [
+      0.688164777211786,
+      0.29957184682794347,
+      1.1413877793258183
+     ]
+    },
+    "emsr_b": {
+     "revenue": 4083582.17,
+     "walked": 0.0,
+     "occupancy": 0.8446725711218465,
+     "refused": 140,
+     "revenue_per_night_sold": 108.12566976460931,
+     "nights_with_walks": 0,
+     "gain": [
+      -0.22007073097664032,
+      -0.712538599457086,
+      0.23932706737700218
+     ]
+    },
+    "network": {
+     "revenue": 4098288.55,
+     "walked": 0.0,
+     "occupancy": 0.8507783145464304,
+     "refused": 213,
+     "revenue_per_night_sold": 107.73629206098843,
+     "nights_with_walks": 0,
+     "gain": [
+      0.13927101730104585,
+      -0.3436273316774749,
+      0.5579455608221329
+     ],
+     "gain_over_emsr_b": [
+      0.36013429846080136,
+      0.10401971045202518,
+      0.6261172961598527
+     ]
+    },
+    "network_no_overbooking": {
+     "revenue": 4083345.3099999996,
+     "walked": 0.0,
+     "occupancy": 0.8483628556092324,
+     "refused": 227,
+     "revenue_per_night_sold": 107.64909074132657,
+     "nights_with_walks": 0,
+     "gain": [
+      -0.2258582658082653,
+      -0.5821525915731726,
+      0.07601648660648895
+     ]
+    }
+   }
+  },
+  {
+   "hotel": "Resort Hotel",
+   "x": 1.0,
+   "walk": 2.0,
+   "policies": {
+    "no_overbooking": {
+     "revenue": 4092588.76,
+     "walked": 0.0,
+     "occupancy": 0.8569064233315441,
+     "refused": 43,
+     "revenue_per_night_sold": 106.81705799446677,
+     "nights_with_walks": 0
+    },
+    "fixed_10": {
+     "revenue": 4120771.1382087152,
+     "walked": 2.0,
+     "occupancy": 0.8619833601717659,
+     "refused": 0,
+     "revenue_per_night_sold": 106.91915461998171,
+     "nights_with_walks": 2,
+     "gain": [
+      0.6886198409222777,
+      0.29785878470679206,
+      1.144439665266749
+     ]
+    },
+    "overbook_model": {
+     "revenue": 4120543.91,
+     "walked": 0.0,
+     "occupancy": 0.8617373412059403,
+     "refused": 9,
+     "revenue_per_night_sold": 106.94378172852323,
+     "nights_with_walks": 0,
+     "gain": [
+      0.6830676532474378,
+      0.29225742434663027,
+      1.1354237006142711
+     ]
+    },
+    "emsr_b": {
+     "revenue": 4083582.17,
+     "walked": 0.0,
+     "occupancy": 0.8446725711218465,
+     "refused": 140,
+     "revenue_per_night_sold": 108.12566976460931,
+     "nights_with_walks": 0,
+     "gain": [
+      -0.22007073097664032,
+      -0.712538599457086,
+      0.23932706737700218
+     ]
+    },
+    "network": {
+     "revenue": 4098108.55,
+     "walked": 0.0,
+     "occupancy": 0.8507559491859008,
+     "refused": 214,
+     "revenue_per_night_sold": 107.73439233418334,
+     "nights_with_walks": 0,
+     "gain": [
+      0.1348728231370222,
+      -0.34752616731132197,
+      0.554195059104351
+     ],
+     "gain_over_emsr_b": [
+      0.35572640381078546,
+      0.0975726022227047,
+      0.6239198568767108
+     ]
+    },
+    "network_no_overbooking": {
+     "revenue": 4083345.3099999996,
+     "walked": 0.0,
+     "occupancy": 0.8483628556092324,
+     "refused": 227,
+     "revenue_per_night_sold": 107.64909074132657,
+     "nights_with_walks": 0,
+     "gain": [
+      -0.2258582658082653,
+      -0.5821525915731726,
+      0.07601648660648895
+     ]
+    }
+   }
+  },
+  {
+   "hotel": "Resort Hotel",
+   "x": 1.0,
+   "walk": 4.0,
+   "policies": {
+    "no_overbooking": {
+     "revenue": 4092588.76,
+     "walked": 0.0,
+     "occupancy": 0.8569064233315441,
+     "refused": 43,
+     "revenue_per_night_sold": 106.81705799446677,
+     "nights_with_walks": 0
+    },
+    "fixed_10": {
+     "revenue": 4120356.3907417553,
+     "walked": 2.0,
+     "occupancy": 0.8619833601717659,
+     "refused": 0,
+     "revenue_per_night_sold": 106.90839341848304,
+     "nights_with_walks": 2,
+     "gain": [
+      0.6784857304293457,
+      0.2868235579147954,
+      1.1367547700621334
+     ]
+    },
+    "overbook_model": {
+     "revenue": 4118748.409999999,
+     "walked": 0.0,
+     "occupancy": 0.8613123993558776,
+     "refused": 15,
+     "revenue_per_night_sold": 106.94992106151487,
+     "nights_with_walks": 0,
+     "gain": [
+      0.639195666461223,
+      0.2678165819099232,
+      1.0829381969005525
+     ]
+    },
+    "emsr_b": {
+     "revenue": 4083582.17,
+     "walked": 0.0,
+     "occupancy": 0.8446725711218465,
+     "refused": 140,
+     "revenue_per_night_sold": 108.12566976460931,
+     "nights_with_walks": 0,
+     "gain": [
+      -0.22007073097664032,
+      -0.712538599457086,
+      0.23932706737700218
+     ]
+    },
+    "network": {
+     "revenue": 4097895.55,
+     "walked": 0.0,
+     "occupancy": 0.8507112184648417,
+     "refused": 216,
+     "revenue_per_night_sold": 107.73445723900413,
+     "nights_with_walks": 0,
+     "gain": [
+      0.12966829337623942,
+      -0.3514438446760898,
+      0.5454745482324864
+     ],
+     "gain_over_emsr_b": [
+      0.3505103951416233,
+      0.09201640476378337,
+      0.6185278036771464
+     ]
+    },
+    "network_no_overbooking": {
+     "revenue": 4083345.3099999996,
+     "walked": 0.0,
+     "occupancy": 0.8483628556092324,
+     "refused": 227,
+     "revenue_per_night_sold": 107.64909074132657,
+     "nights_with_walks": 0,
+     "gain": [
+      -0.2258582658082653,
+      -0.5821525915731726,
+      0.07601648660648895
+     ]
+    }
+   }
+  },
+  {
+   "hotel": "Resort Hotel",
+   "x": 0.9,
+   "walk": 0.5,
+   "policies": {
+    "no_overbooking": {
+     "revenue": 3747887.0989618395,
+     "walked": 1.0,
+     "occupancy": 0.8902523674946701,
+     "refused": 782,
+     "revenue_per_night_sold": 104.36599089309235,
+     "nights_with_walks": 1
+    },
+    "fixed_10": {
+     "revenue": 3809325.855621649,
+     "walked": 1472.0,
+     "occupancy": 0.9102583172194952,
+     "refused": 84,
+     "revenue_per_night_sold": 103.74546150720761,
+     "nights_with_walks": 144,
+     "gain": [
+      1.6392904865471625,
+      0.9288778237677026,
+      2.2944002933132484
+     ]
+    },
+    "overbook_model": {
+     "revenue": 3836361.0437952178,
+     "walked": 271.0,
+     "occupancy": 0.9050523079974218,
+     "refused": 756,
+     "revenue_per_night_sold": 105.08275018612956,
+     "nights_with_walks": 105,
+     "gain": [
+      2.3606352725482393,
+      1.8385396629818163,
+      2.89064789005921
+     ]
+    },
+    "emsr_b": {
+     "revenue": 3851230.1223889813,
+     "walked": 39.0,
+     "occupancy": 0.8824185631414547,
+     "refused": 837,
+     "revenue_per_night_sold": 108.19581745719852,
+     "nights_with_walks": 24,
+     "gain": [
+      2.75736757000411,
+      1.9531651764798852,
+      3.6069789239962855
+     ]
+    },
+    "network": {
+     "revenue": 3885582.692011584,
+     "walked": 104.0,
+     "occupancy": 0.8966235311616838,
+     "refused": 971,
+     "revenue_per_night_sold": 107.43150553007034,
+     "nights_with_walks": 55,
+     "gain": [
+      3.6739525341594748,
+      2.9583368732979034,
+      4.374494742640187
+     ],
+     "gain_over_emsr_b": [
+      0.8919895340165684,
+      0.5165668097383991,
+      1.2463345719876957
+     ]
+    },
+    "network_no_overbooking": {
+     "revenue": 3806216.1413570493,
+     "walked": 1.0,
+     "occupancy": 0.8853190539937528,
+     "refused": 1003,
+     "revenue_per_night_sold": 106.58087313387794,
+     "nights_with_walks": 1,
+     "gain": [
+      1.5563180227965434,
+      1.0738355302838538,
+      2.1215941364224444
+     ]
+    }
+   }
+  },
+  {
+   "hotel": "Resort Hotel",
+   "x": 0.9,
+   "walk": 1.0,
+   "policies": {
+    "no_overbooking": {
+     "revenue": 3747835.2555284696,
+     "walked": 1.0,
+     "occupancy": 0.8902523674946701,
+     "refused": 782,
+     "revenue_per_night_sold": 104.36454722866168,
+     "nights_with_walks": 1
+    },
+    "fixed_10": {
+     "revenue": 3733012.321700944,
+     "walked": 1472.0,
+     "occupancy": 0.9102583172194952,
+     "refused": 84,
+     "revenue_per_night_sold": 101.66709302524495,
+     "nights_with_walks": 144,
+     "gain": [
+      -0.39550654756396186,
+      -1.306299614423826,
+      0.433172262687843
+     ]
+    },
+    "overbook_model": {
+     "revenue": 3825417.265414874,
+     "walked": 169.0,
+     "occupancy": 0.9030442758689078,
+     "refused": 782,
+     "revenue_per_night_sold": 105.01598444601186,
+     "nights_with_walks": 75,
+     "gain": [
+      2.0700485639533417,
+      1.526498111319858,
+      2.612151433064978
+     ]
+    },
+    "emsr_b": {
+     "revenue": 3849208.2284875493,
+     "walked": 39.0,
+     "occupancy": 0.8824185631414547,
+     "refused": 837,
+     "revenue_per_night_sold": 108.139014706772,
+     "nights_with_walks": 24,
+     "gain": [
+      2.7048406892897336,
+      1.8959801196874693,
+      3.563385951131838
+     ]
+    },
+    "network": {
+     "revenue": 3877943.82153874,
+     "walked": 82.0,
+     "occupancy": 0.8958302345183202,
+     "refused": 989,
+     "revenue_per_night_sold": 107.31524854822725,
+     "nights_with_walks": 45,
+     "gain": [
+      3.471565774358565,
+      2.7235514854697573,
+      4.204907755265297
+     ],
+     "gain_over_emsr_b": [
+      0.7465325683999602,
+      0.3826041942513464,
+      1.0864097390836314
+     ]
+    },
+    "network_no_overbooking": {
+     "revenue": 3806164.2979236795,
+     "walked": 1.0,
+     "occupancy": 0.8853190539937528,
+     "refused": 1003,
+     "revenue_per_night_sold": 106.57942142483421,
+     "nights_with_walks": 1,
+     "gain": [
+      1.5563395511893896,
+      1.0738358648467212,
+      2.121627436977293
+     ]
+    }
+   }
+  },
+  {
+   "hotel": "Resort Hotel",
+   "x": 0.9,
+   "walk": 2.0,
+   "policies": {
+    "no_overbooking": {
+     "revenue": 3747731.5686617293,
+     "walked": 1.0,
+     "occupancy": 0.8902523674946701,
+     "refused": 782,
+     "revenue_per_night_sold": 104.36165989980032,
+     "nights_with_walks": 1
+    },
+    "fixed_10": {
+     "revenue": 3580385.2538595344,
+     "walked": 1472.0,
+     "occupancy": 0.9102583172194952,
+     "refused": 84,
+     "revenue_per_night_sold": 97.51035606131964,
+     "nights_with_walks": 144,
+     "gain": [
+      -4.465269503331914,
+      -5.94426642177863,
+      -3.121202129714829
+     ]
+    },
+    "overbook_model": {
+     "revenue": 3817330.7279859083,
+     "walked": 86.0,
+     "occupancy": 0.9010610342604988,
+     "refused": 817,
+     "revenue_per_night_sold": 105.0246437941483,
+     "nights_with_walks": 43,
+     "gain": [
+      1.8571009702552432,
+      1.315977691811303,
+      2.4063814107505372
+     ]
+    },
+    "emsr_b": {
+     "revenue": 3847582.0695994655,
+     "walked": 37.0,
+     "occupancy": 0.88249293470177,
+     "refused": 838,
+     "revenue_per_night_sold": 108.08422016965744,
+     "nights_with_walks": 23,
+     "gain": [
+      2.6642916950797346,
+      1.8269889276905815,
+      3.546718351023651
+     ]
+    },
+    "network": {
+     "revenue": 3866822.0252575595,
+     "walked": 46.0,
+     "occupancy": 0.8942684317516981,
+     "refused": 1008,
+     "revenue_per_night_sold": 107.19435658962547,
+     "nights_with_walks": 28,
+     "gain": [
+      3.177667728170719,
+      2.4096662515996337,
+      3.9763708195165037
+     ],
+     "gain_over_emsr_b": [
+      0.5000531583227996,
+      0.15116386355498115,
+      0.8209733482503103
+     ]
+    },
+    "network_no_overbooking": {
+     "revenue": 3806060.611056939,
+     "walked": 1.0,
+     "occupancy": 0.8853190539937528,
+     "refused": 1003,
+     "revenue_per_night_sold": 106.57651800674672,
+     "nights_with_walks": 1,
+     "gain": [
+      1.5563826097619415,
+      1.073836533997511,
+      2.121694041303694
+     ]
+    }
+   }
+  },
+  {
+   "hotel": "Resort Hotel",
+   "x": 0.9,
+   "walk": 4.0,
+   "policies": {
+    "no_overbooking": {
+     "revenue": 3747524.1949282493,
+     "walked": 1.0,
+     "occupancy": 0.8902523674946701,
+     "refused": 782,
+     "revenue_per_night_sold": 104.35588524207762,
+     "nights_with_walks": 1
+    },
+    "fixed_10": {
+     "revenue": 3275131.118176715,
+     "walked": 1472.0,
+     "occupancy": 0.9102583172194952,
+     "refused": 84,
+     "revenue_per_night_sold": 89.196882133469,
+     "nights_with_walks": 144,
+     "gain": [
+      -12.605471030469994,
+      -15.315637610225465,
+      -10.082094798245686
+     ]
+    },
+    "overbook_model": {
+     "revenue": 3806050.155878609,
+     "walked": 29.0,
+     "occupancy": 0.8979870097674649,
+     "refused": 845,
+     "revenue_per_night_sold": 105.07274814009357,
+     "nights_with_walks": 19,
+     "gain": [
+      1.5617233647101214,
+      1.0043322817496658,
+      2.1462335916970665
+     ]
+    },
+    "emsr_b": {
+     "revenue": 3847242.9329025513,
+     "walked": 21.0,
+     "occupancy": 0.8816500570181962,
+     "refused": 843,
+     "revenue_per_night_sold": 108.17801520927205,
+     "nights_with_walks": 14,
+     "gain": [
+      2.6609231265072975,
+      1.8561182044493836,
+      3.52040899539787
+     ]
+    },
+    "network": {
+     "revenue": 3858694.1564677153,
+     "walked": 21.0,
+     "occupancy": 0.8925083048242353,
+     "refused": 1029,
+     "revenue_per_night_sold": 107.1799943466395,
+     "nights_with_walks": 15,
+     "gain": [
+      2.966490828529378,
+      2.2479848893777734,
+      3.7276464033688326
+     ],
+     "gain_over_emsr_b": [
+      0.29764753005925293,
+      -0.03073672912186603,
+      0.6519023071133428
+     ]
+    },
+    "network_no_overbooking": {
+     "revenue": 3805853.2373234592,
+     "walked": 1.0,
+     "occupancy": 0.8853190539937528,
+     "refused": 1003,
+     "revenue_per_night_sold": 106.57071117057177,
+     "nights_with_walks": 1,
+     "gain": [
+      1.5564687340551497,
+      1.0738378723993247,
+      2.121827262824652
+     ]
+    }
+   }
+  },
+  {
+   "hotel": "Resort Hotel",
+   "x": 0.8,
+   "walk": 0.5,
+   "policies": {
+    "no_overbooking": {
+     "revenue": 3303214.1997124655,
+     "walked": 4.0,
+     "occupancy": 0.9086811679404272,
+     "refused": 1806,
+     "revenue_per_night_sold": 101.7657413879807,
+     "nights_with_walks": 4
+    },
+    "fixed_10": {
+     "revenue": 3324503.8027255894,
+     "walked": 1754.0,
+     "occupancy": 0.9319727891156463,
+     "refused": 1028,
+     "revenue_per_night_sold": 99.86193874397253,
+     "nights_with_walks": 169,
+     "gain": [
+      0.6445117308764514,
+      -0.0645835570793829,
+      1.4725073635644454
+     ]
+    },
+    "overbook_model": {
+     "revenue": 3371998.2937923362,
+     "walked": 490.0,
+     "occupancy": 0.9276615996192715,
+     "refused": 1971,
+     "revenue_per_night_sold": 101.75931115648177,
+     "nights_with_walks": 130,
+     "gain": [
+      2.082338289955832,
+      1.1850815926515497,
+      3.0955622206962867
+     ]
+    },
+    "emsr_b": {
+     "revenue": 3475270.011620323,
+     "walked": 93.0,
+     "occupancy": 0.9045939363399681,
+     "refused": 1813,
+     "revenue_per_night_sold": 107.55021234860035,
+     "nights_with_walks": 42,
+     "gain": [
+      5.208739170558019,
+      3.5501609358279134,
+      7.186879647380391
+     ]
+    },
+    "network": {
+     "revenue": 3535110.2868472086,
+     "walked": 225.0,
+     "occupancy": 0.9197670837882478,
+     "refused": 2053,
+     "revenue_per_night_sold": 107.59733029515168,
+     "nights_with_walks": 83,
+     "gain": [
+      7.020316368067481,
+      5.647370090234155,
+      8.469404195982378
+     ],
+     "gain_over_emsr_b": [
+      1.721888515908021,
+      0.7397376742183182,
+      2.6530508310501473
+     ]
+    },
+    "network_no_overbooking": {
+     "revenue": 3439679.38,
+     "walked": 0.0,
+     "occupancy": 0.9075053889868705,
+     "refused": 2022,
+     "revenue_per_night_sold": 106.10727025943177,
+     "nights_with_walks": 0,
+     "gain": [
+      4.131284622699094,
+      2.859477206320601,
+      5.677999889645253
+     ]
+    }
+   }
+  },
+  {
+   "hotel": "Resort Hotel",
+   "x": 0.8,
+   "walk": 1.0,
+   "policies": {
+    "no_overbooking": {
+     "revenue": 3303006.8259789855,
+     "walked": 4.0,
+     "occupancy": 0.9086811679404272,
+     "refused": 1806,
+     "revenue_per_night_sold": 101.75935259801551,
+     "nights_with_walks": 4
+    },
+    "fixed_10": {
+     "revenue": 3233570.420594532,
+     "walked": 1754.0,
+     "occupancy": 0.9319727891156463,
+     "refused": 1028,
+     "revenue_per_night_sold": 97.13046831259295,
+     "nights_with_walks": 169,
+     "gain": [
+      -2.102218040796,
+      -3.065411514659658,
+      -1.0943561030977456
+     ]
+    },
+    "overbook_model": {
+     "revenue": 3352520.27578542,
+     "walked": 305.0,
+     "occupancy": 0.9254500153971054,
+     "refused": 1980,
+     "revenue_per_night_sold": 101.41328198274003,
+     "nights_with_walks": 97,
+     "gain": [
+      1.4990417039710158,
+      0.6108591698388821,
+      2.487766498942088
+     ]
+    },
+    "emsr_b": {
+     "revenue": 3470448.572316909,
+     "walked": 93.0,
+     "occupancy": 0.9045939363399681,
+     "refused": 1813,
+     "revenue_per_night_sold": 107.401001835698,
+     "nights_with_walks": 42,
+     "gain": [
+      5.06937330619337,
+      3.4078481431962504,
+      7.051739911091706
+     ]
+    },
+    "network": {
+     "revenue": 3524443.7898970526,
+     "walked": 154.0,
+     "occupancy": 0.9190392206265222,
+     "refused": 2063,
+     "revenue_per_night_sold": 107.35763471007502,
+     "nights_with_walks": 65,
+     "gain": [
+      6.704102521872168,
+      5.291638607568066,
+      8.22969030895413
+     ],
+     "gain_over_emsr_b": [
+      1.555857015454798,
+      0.6242261810037708,
+      2.46851996334253
+     ]
+    },
+    "network_no_overbooking": {
+     "revenue": 3439679.38,
+     "walked": 0.0,
+     "occupancy": 0.9075053889868705,
+     "refused": 2022,
+     "revenue_per_night_sold": 106.10727025943177,
+     "nights_with_walks": 0,
+     "gain": [
+      4.137822330430874,
+      2.8637349707639514,
+      5.685253333179207
+     ]
+    }
+   }
+  },
+  {
+   "hotel": "Resort Hotel",
+   "x": 0.8,
+   "walk": 2.0,
+   "policies": {
+    "no_overbooking": {
+     "revenue": 3302592.078512025,
+     "walked": 4.0,
+     "occupancy": 0.9086811679404272,
+     "refused": 1806,
+     "revenue_per_night_sold": 101.74657501808512,
+     "nights_with_walks": 4
+    },
+    "fixed_10": {
+     "revenue": 3051703.6563324174,
+     "walked": 1754.0,
+     "occupancy": 0.9319727891156463,
+     "refused": 1028,
+     "revenue_per_night_sold": 91.66752744983381,
+     "nights_with_walks": 169,
+     "gain": [
+      -7.596712406960194,
+      -9.258930440013733,
+      -6.016742401032477
+     ]
+    },
+    "overbook_model": {
+     "revenue": 3341104.425652092,
+     "walked": 156.0,
+     "occupancy": 0.9226225469611713,
+     "refused": 2014,
+     "revenue_per_night_sold": 101.37768685414606,
+     "nights_with_walks": 59,
+     "gain": [
+      1.166124856613182,
+      0.30223531487025,
+      2.0890742359327104
+     ]
+    },
+    "emsr_b": {
+     "revenue": 3464009.909031871,
+     "walked": 79.0,
+     "occupancy": 0.904397973181042,
+     "refused": 1796,
+     "revenue_per_night_sold": 107.22497087327031,
+     "nights_with_walks": 36,
+     "gain": [
+      4.887610297683875,
+      3.200105013796401,
+      6.867801191638477
+     ]
+    },
+    "network": {
+     "revenue": 3510387.477100829,
+     "walked": 92.0,
+     "occupancy": 0.91713557851124,
+     "refused": 2080,
+     "revenue_per_night_sold": 107.15141409300172,
+     "nights_with_walks": 40,
+     "gain": [
+      6.291888118451072,
+      4.858835467249446,
+      7.8004244996955965
+     ],
+     "gain_over_emsr_b": [
+      1.3388405139383774,
+      0.354934270869095,
+      2.3032831201503283
+     ]
+    },
+    "network_no_overbooking": {
+     "revenue": 3439679.38,
+     "walked": 0.0,
+     "occupancy": 0.9075053889868705,
+     "refused": 2022,
+     "revenue_per_night_sold": 106.10727025943177,
+     "nights_with_walks": 0,
+     "gain": [
+      4.150900208957653,
+      2.8753554905339445,
+      5.706302532946339
+     ]
+    }
+   }
+  },
+  {
+   "hotel": "Resort Hotel",
+   "x": 0.8,
+   "walk": 4.0,
+   "policies": {
+    "no_overbooking": {
+     "revenue": 3301762.5835781046,
+     "walked": 4.0,
+     "occupancy": 0.9086811679404272,
+     "refused": 1806,
+     "revenue_per_night_sold": 101.72101985822437,
+     "nights_with_walks": 4
+    },
+    "fixed_10": {
+     "revenue": 2687970.127808189,
+     "walked": 1754.0,
+     "occupancy": 0.9319727891156463,
+     "refused": 1028,
+     "revenue_per_night_sold": 80.74164572431555,
+     "nights_with_walks": 169,
+     "gain": [
+      -18.589842250400434,
+      -21.90763808420008,
+      -15.630980508598816
+     ]
+    },
+    "overbook_model": {
+     "revenue": 3331839.899745442,
+     "walked": 68.0,
+     "occupancy": 0.9185913048346911,
+     "refused": 2036,
+     "revenue_per_night_sold": 101.5402401409637,
+     "nights_with_walks": 32,
+     "gain": [
+      0.9109472715249867,
+      0.08165569190948463,
+      1.718683840426677
+     ]
+    },
+    "emsr_b": {
+     "revenue": 3466693.39486527,
+     "walked": 47.0,
+     "occupancy": 0.9027462836986646,
+     "refused": 1816,
+     "revenue_per_night_sold": 107.5043692394725,
+     "nights_with_walks": 24,
+     "gain": [
+      4.99523533604378,
+      3.401257525312043,
+      6.829827706205243
+     ]
+    },
+    "network": {
+     "revenue": 3495912.517554663,
+     "walked": 43.0,
+     "occupancy": 0.9145880574452003,
+     "refused": 2083,
+     "revenue_per_night_sold": 107.00681106687063,
+     "nights_with_walks": 22,
+     "gain": [
+      5.880190627339377,
+      4.471312693838812,
+      7.39393661094501
+     ],
+     "gain_over_emsr_b": [
+      0.8428528099044374,
+      0.0011859382517304398,
+      1.6474778738921598
+     ]
+    },
+    "network_no_overbooking": {
+     "revenue": 3439679.38,
+     "walked": 0.0,
+     "occupancy": 0.9075053889868705,
+     "refused": 2022,
+     "revenue_per_night_sold": 106.10727025943177,
+     "nights_with_walks": 0,
+     "gain": [
+      4.177065822595738,
+      2.893955586903207,
+      5.742169883200772
+     ]
+    }
+   }
+  },
+  {
+   "hotel": "Resort Hotel",
+   "x": 0.7,
+   "walk": 0.5,
+   "policies": {
+    "no_overbooking": {
+     "revenue": 2901518.242763809,
+     "walked": 8.0,
+     "occupancy": 0.9232781446390405,
+     "refused": 2748,
+     "revenue_per_night_sold": 100.2528589165852,
+     "nights_with_walks": 8
+    },
+    "fixed_10": {
+     "revenue": 2894909.0728395376,
+     "walked": 1609.0,
+     "occupancy": 0.9463106517370083,
+     "refused": 2113,
+     "revenue_per_night_sold": 97.58997683520556,
+     "nights_with_walks": 177,
+     "gain": [
+      -0.22778315941159866,
+      -0.9167624957972637,
+      0.4930355763279718
+     ]
+    },
+    "overbook_model": {
+     "revenue": 2928027.5052268216,
+     "walked": 637.0,
+     "occupancy": 0.9459916419434077,
+     "refused": 3054,
+     "revenue_per_night_sold": 98.73971488591157,
+     "nights_with_walks": 142,
+     "gain": [
+      0.9136341820054072,
+      -0.007053671598615497,
+      1.873618039299375
+     ]
+    },
+    "emsr_b": {
+     "revenue": 3109334.136697567,
+     "walked": 130.0,
+     "occupancy": 0.9225125211343987,
+     "refused": 2832,
+     "revenue_per_night_sold": 107.52244749628491,
+     "nights_with_walks": 50,
+     "gain": [
+      7.162315606735792,
+      4.929404774238048,
+      9.80217676725219
+     ]
+    },
+    "network": {
+     "revenue": 3186374.1477953363,
+     "walked": 292.0,
+     "occupancy": 0.940855584266437,
+     "refused": 3150,
+     "revenue_per_night_sold": 108.03831918744571,
+     "nights_with_walks": 105,
+     "gain": [
+      9.81747765129304,
+      7.929307318081327,
+      11.917366567437302
+     ],
+     "gain_over_emsr_b": [
+      2.4777012604889626,
+      1.2886386619260566,
+      3.574128140825267
+     ]
+    },
+    "network_no_overbooking": {
+     "revenue": 3091466.1233434426,
+     "walked": 4.0,
+     "occupancy": 0.9243946789166427,
+     "refused": 3075,
+     "revenue_per_night_sold": 106.6868938586963,
+     "nights_with_walks": 4,
+     "gain": [
+      6.5464996145845555,
+      4.732282197414668,
+      8.693086115282288
+     ]
+    }
+   }
+  },
+  {
+   "hotel": "Resort Hotel",
+   "x": 0.7,
+   "walk": 1.0,
+   "policies": {
+    "no_overbooking": {
+     "revenue": 2901103.495296849,
+     "walked": 8.0,
+     "occupancy": 0.9232781446390405,
+     "refused": 2748,
+     "revenue_per_night_sold": 100.2385286191987,
+     "nights_with_walks": 8
+    },
+    "fixed_10": {
+     "revenue": 2811492.9885471365,
+     "walked": 1609.0,
+     "occupancy": 0.9463106517370083,
+     "refused": 2113,
+     "revenue_per_night_sold": 94.7779459461683,
+     "nights_with_walks": 177,
+     "gain": [
+      -3.088842121454316,
+      -4.074222938805214,
+      -2.129108468952106
+     ]
+    },
+    "overbook_model": {
+     "revenue": 2919141.2719537234,
+     "walked": 400.0,
+     "occupancy": 0.9433757616358822,
+     "refused": 3080,
+     "revenue_per_night_sold": 98.71301474211157,
+     "nights_with_walks": 113,
+     "gain": [
+      0.6217557107534022,
+      -0.2718961425666544,
+      1.5253942876968936
+     ]
+    },
+    "emsr_b": {
+     "revenue": 3102696.4429028146,
+     "walked": 129.0,
+     "occupancy": 0.9225125211343987,
+     "refused": 2833,
+     "revenue_per_night_sold": 107.29291247329742,
+     "nights_with_walks": 50,
+     "gain": [
+      6.948836810985193,
+      4.714960979987958,
+      9.565596114646763
+     ]
+    },
+    "network": {
+     "revenue": 3171029.2894176394,
+     "walked": 203.0,
+     "occupancy": 0.9401218617411555,
+     "refused": 3168,
+     "revenue_per_night_sold": 107.60194399109737,
+     "nights_with_walks": 84,
+     "gain": [
+      9.304245593388272,
+      7.396153484035511,
+      11.449927693226185
+     ],
+     "gain_over_emsr_b": [
+      2.202369705587248,
+      1.0396276691288837,
+      3.2735179376823442
+     ]
+    },
+    "network_no_overbooking": {
+     "revenue": 3091258.749609963,
+     "walked": 4.0,
+     "occupancy": 0.9243946789166427,
+     "refused": 3075,
+     "revenue_per_night_sold": 106.6797373644602,
+     "nights_with_walks": 4,
+     "gain": [
+      6.554583613490039,
+      4.73704251041711,
+      8.70294554937491
+     ]
+    }
+   }
+  },
+  {
+   "hotel": "Resort Hotel",
+   "x": 0.7,
+   "walk": 2.0,
+   "policies": {
+    "no_overbooking": {
+     "revenue": 2900274.000362928,
+     "walked": 8.0,
+     "occupancy": 0.9232781446390405,
+     "refused": 2748,
+     "revenue_per_night_sold": 100.20986802442567,
+     "nights_with_walks": 8
+    },
+    "fixed_10": {
+     "revenue": 2644660.819962335,
+     "walked": 1609.0,
+     "occupancy": 0.9463106517370083,
+     "refused": 2113,
+     "revenue_per_night_sold": 89.15388416809381,
+     "nights_with_walks": 177,
+     "gain": [
+      -8.813414883166448,
+      -10.600537506824654,
+      -7.182572144940036
+     ]
+    },
+    "overbook_model": {
+     "revenue": 2908236.605163171,
+     "walked": 222.0,
+     "occupancy": 0.9400899607617954,
+     "refused": 3135,
+     "revenue_per_night_sold": 98.68799773196142,
+     "nights_with_walks": 79,
+     "gain": [
+      0.2745466393605067,
+      -0.5877608663534795,
+      1.1668597595885741
+     ]
+    },
+    "emsr_b": {
+     "revenue": 3097814.078807542,
+     "walked": 119.0,
+     "occupancy": 0.9220340064439978,
+     "refused": 2832,
+     "revenue_per_night_sold": 107.17967265707858,
+     "nights_with_walks": 46,
+     "gain": [
+      6.81108331212481,
+      4.6295103762631875,
+      9.355469467639638
+     ]
+    },
+    "network": {
+     "revenue": 3154583.7243412277,
+     "walked": 111.0,
+     "occupancy": 0.9379206941653109,
+     "refused": 3181,
+     "revenue_per_night_sold": 107.2951166402921,
+     "nights_with_walks": 46,
+     "gain": [
+      8.768472356283464,
+      6.848967104018043,
+      10.942838920016477
+     ],
+     "gain_over_emsr_b": [
+      1.8325710997975087,
+      0.7246229503009499,
+      2.8255367989374918
+     ]
+    },
+    "network_no_overbooking": {
+     "revenue": 3090844.002143002,
+     "walked": 4.0,
+     "occupancy": 0.9243946789166427,
+     "refused": 3075,
+     "revenue_per_night_sold": 106.66542437598793,
+     "nights_with_walks": 4,
+     "gain": [
+      6.570758547510569,
+      4.746906451377647,
+      8.722973947532994
+     ]
+    }
+   }
+  },
+  {
+   "hotel": "Resort Hotel",
+   "x": 0.7,
+   "walk": 4.0,
+   "policies": {
+    "no_overbooking": {
+     "revenue": 2898615.0104950867,
+     "walked": 8.0,
+     "occupancy": 0.9232781446390405,
+     "refused": 2748,
+     "revenue_per_night_sold": 100.15254683487964,
+     "nights_with_walks": 8
+    },
+    "fixed_10": {
+     "revenue": 2310996.4827927314,
+     "walked": 1609.0,
+     "occupancy": 0.9463106517370083,
+     "refused": 2113,
+     "revenue_per_night_sold": 77.90576061194483,
+     "nights_with_walks": 177,
+     "gain": [
+      -20.27238959208969,
+      -23.779328596671192,
+      -17.152560071339103
+     ]
+    },
+    "overbook_model": {
+     "revenue": 2911147.1301854644,
+     "walked": 83.0,
+     "occupancy": 0.9356238236513861,
+     "refused": 3096,
+     "revenue_per_night_sold": 99.25831532563213,
+     "nights_with_walks": 41,
+     "gain": [
+      0.4323485404236882,
+      -0.3631921401701538,
+      1.2718957345573298
+     ]
+    },
+    "emsr_b": {
+     "revenue": 3103054.3951016525,
+     "walked": 58.0,
+     "occupancy": 0.9193543241777522,
+     "refused": 2836,
+     "revenue_per_night_sold": 107.67390940357585,
+     "nights_with_walks": 32,
+     "gain": [
+      7.053002343062009,
+      4.998438097697284,
+      9.406325458678829
+     ]
+    },
+    "network": {
+     "revenue": 3143696.4185801446,
+     "walked": 50.0,
+     "occupancy": 0.9347943981880243,
+     "refused": 3197,
+     "revenue_per_night_sold": 107.28240857864876,
+     "nights_with_walks": 24,
+     "gain": [
+      8.45512105601074,
+      6.527878199757269,
+      10.571415335522513
+     ],
+     "gain_over_emsr_b": [
+      1.3097425408541863,
+      0.2827658368650421,
+      2.198579597747846
+     ]
+    },
+    "network_no_overbooking": {
+     "revenue": 3090014.5072090817,
+     "walked": 4.0,
+     "occupancy": 0.9243946789166427,
+     "refused": 3075,
+     "revenue_per_night_sold": 106.63679839904344,
+     "nights_with_walks": 4,
+     "gain": [
+      6.603136188179182,
+      4.760838418602841,
+      8.769722742812132
+     ]
+    }
+   }
+  }
+ ],
+ "order": [
+  {
+   "hotel": "City Hotel",
+   "x": 0,
+   "walk": 1.0,
+   "policies": {
+    "no_overbooking": {
+     "revenue": 4598730.930394305,
+     "walked": 1.0,
+     "occupancy": 0.9208047553726566,
+     "refused": 3598,
+     "revenue_per_night_sold": 114.18042830455619,
+     "nights_with_walks": 1
+    },
+    "overbook_model": {
+     "revenue": 4601510.257961163,
+     "walked": 1305.0,
+     "occupancy": 0.9430498399634202,
+     "refused": 2784,
+     "revenue_per_night_sold": 111.55446818010529,
+     "nights_with_walks": 164,
+     "gain": [
+      0.06043683809568989,
+      -0.8059028894615236,
+      0.993618105366893
+     ]
+    },
+    "network": {
+     "revenue": 4852220.0265373215,
+     "walked": 428.0,
+     "occupancy": 0.9388660265203476,
+     "refused": 3592,
+     "revenue_per_night_sold": 118.15662656546344,
+     "nights_with_walks": 109,
+     "gain": [
+      5.512153243575013,
+      4.409229031108042,
+      6.530078593349655
+     ]
+    }
+   }
+  },
+  {
+   "hotel": "City Hotel",
+   "x": 1,
+   "walk": 1.0,
+   "policies": {
+    "no_overbooking": {
+     "revenue": 4592091.767631875,
+     "walked": 1.0,
+     "occupancy": 0.9202331961591221,
+     "refused": 3570,
+     "revenue_per_night_sold": 114.0864020181331,
+     "nights_with_walks": 1
+    },
+    "overbook_model": {
+     "revenue": 4602139.025537051,
+     "walked": 1278.0,
+     "occupancy": 0.9427754915409235,
+     "refused": 2778,
+     "revenue_per_night_sold": 111.60217827526375,
+     "nights_with_walks": 160,
+     "gain": [
+      0.21879479796105272,
+      -0.6452928386197443,
+      1.1541028344919833
+     ]
+    },
+    "network": {
+     "revenue": 4852321.427696144,
+     "walked": 433.0,
+     "occupancy": 0.9388431641518061,
+     "refused": 3595,
+     "revenue_per_night_sold": 118.16197315709593,
+     "nights_with_walks": 107,
+     "gain": [
+      5.666908965072115,
+      4.572468917274017,
+      6.701339910661354
+     ]
+    }
+   }
+  },
+  {
+   "hotel": "City Hotel",
+   "x": 2,
+   "walk": 1.0,
+   "policies": {
+    "no_overbooking": {
+     "revenue": 4599694.768902592,
+     "walked": 1.0,
+     "occupancy": 0.9204846822130772,
+     "refused": 3596,
+     "revenue_per_night_sold": 114.24407056039422,
+     "nights_with_walks": 1
+    },
+    "overbook_model": {
+     "revenue": 4601299.274724181,
+     "walked": 1307.0,
+     "occupancy": 0.9430269775948789,
+     "refused": 2792,
+     "revenue_per_night_sold": 111.55205766883681,
+     "nights_with_walks": 162,
+     "gain": [
+      0.034882875977682026,
+      -0.8698752348579383,
+      1.0073824926988506
+     ]
+    },
+    "network": {
+     "revenue": 4852154.393988814,
+     "walked": 426.0,
+     "occupancy": 0.9387517146776406,
+     "refused": 3597,
+     "revenue_per_night_sold": 118.16941608798652,
+     "nights_with_walks": 107,
+     "gain": [
+      5.488616914170907,
+      4.421170988775077,
+      6.463604404663984
+     ]
+    }
+   }
+  },
+  {
+   "hotel": "City Hotel",
+   "x": 3,
+   "walk": 1.0,
+   "policies": {
+    "no_overbooking": {
+     "revenue": 4594948.100000001,
+     "walked": 0.0,
+     "occupancy": 0.9200045724737083,
+     "refused": 3591,
+     "revenue_per_night_sold": 114.18573345592804,
+     "nights_with_walks": 0
+    },
+    "overbook_model": {
+     "revenue": 4600069.971440756,
+     "walked": 1303.0,
+     "occupancy": 0.9429126657521719,
+     "refused": 2792,
+     "revenue_per_night_sold": 111.5357750755463,
+     "nights_with_walks": 166,
+     "gain": [
+      0.11146744923529184,
+      -0.7450225691515574,
+      1.030720462526665
+     ]
+    },
+    "network": {
+     "revenue": 4851755.707621298,
+     "walked": 439.0,
+     "occupancy": 0.9388431641518061,
+     "refused": 3585,
+     "revenue_per_night_sold": 118.14819694682328,
+     "nights_with_walks": 109,
+     "gain": [
+      5.588912040623417,
+      4.489722791978327,
+      6.588422080278291
+     ]
+    }
+   }
+  },
+  {
+   "hotel": "City Hotel",
+   "x": 4,
+   "walk": 1.0,
+   "policies": {
+    "no_overbooking": {
+     "revenue": 4588465.008792096,
+     "walked": 1.0,
+     "occupancy": 0.9201188843164152,
+     "refused": 3589,
+     "revenue_per_night_sold": 114.01046088535745,
+     "nights_with_walks": 1
+    },
+    "overbook_model": {
+     "revenue": 4601002.457297088,
+     "walked": 1304.0,
+     "occupancy": 0.9429355281207132,
+     "refused": 2788,
+     "revenue_per_night_sold": 111.55567979092929,
+     "nights_with_walks": 164,
+     "gain": [
+      0.273238402842102,
+      -0.6141475086191391,
+      1.2241125215719568
+     ]
+    },
+    "network": {
+     "revenue": 4851261.75517372,
+     "walked": 435.0,
+     "occupancy": 0.9388203017832647,
+     "refused": 3591,
+     "revenue_per_night_sold": 118.13904527502729,
+     "nights_with_walks": 112,
+     "gain": [
+      5.727334650652716,
+      4.611914216751456,
+      6.784038172575252
+     ]
+    }
+   }
+  },
+  {
+   "hotel": "Resort Hotel",
+   "x": 0,
+   "walk": 1.0,
+   "policies": {
+    "no_overbooking": {
+     "revenue": 3310565.3421527864,
+     "walked": 5.0,
+     "occupancy": 0.9103328574228046,
+     "refused": 1950,
+     "revenue_per_night_sold": 101.80716348338724,
+     "nights_with_walks": 5
+    },
+    "overbook_model": {
+     "revenue": 3355003.714767524,
+     "walked": 323.0,
+     "occupancy": 0.9261778785588309,
+     "refused": 2031,
+     "revenue_per_night_sold": 101.40864813104595,
+     "nights_with_walks": 103,
+     "gain": [
+      1.3423197557502542,
+      0.5776478993023665,
+      2.210625868910179
+     ]
+    },
+    "network": {
+     "revenue": 3525203.114318909,
+     "walked": 167.0,
+     "occupancy": 0.9193191679964167,
+     "refused": 2086,
+     "revenue_per_night_sold": 107.34806523703247,
+     "nights_with_walks": 69,
+     "gain": [
+      6.4834174826027935,
+      5.143410117781947,
+      7.90993572684718
+     ]
+    }
+   }
+  },
+  {
+   "hotel": "Resort Hotel",
+   "x": 1,
+   "walk": 1.0,
+   "policies": {
+    "no_overbooking": {
+     "revenue": 3301975.8911392726,
+     "walked": 5.0,
+     "occupancy": 0.9103048626858151,
+     "refused": 1951,
+     "revenue_per_night_sold": 101.54614174552611,
+     "nights_with_walks": 5
+    },
+    "overbook_model": {
+     "revenue": 3356978.4541624645,
+     "walked": 323.0,
+     "occupancy": 0.9260938943478626,
+     "refused": 2018,
+     "revenue_per_night_sold": 101.47753859201549,
+     "nights_with_walks": 100,
+     "gain": [
+      1.6657469598972297,
+      0.8092934316186917,
+      2.6181882425626126
+     ]
+    },
+    "network": {
+     "revenue": 3526165.8893837593,
+     "walked": 160.0,
+     "occupancy": 0.9196271101033006,
+     "refused": 2081,
+     "revenue_per_night_sold": 107.34142737850105,
+     "nights_with_walks": 68,
+     "gain": [
+      6.789571021584151,
+      5.383402244735266,
+      8.302880295202858
+     ]
+    }
+   }
+  },
+  {
+   "hotel": "Resort Hotel",
+   "x": 2,
+   "walk": 1.0,
+   "policies": {
+    "no_overbooking": {
+     "revenue": 3308070.7889771108,
+     "walked": 5.0,
+     "occupancy": 0.9103328574228046,
+     "refused": 1908,
+     "revenue_per_night_sold": 101.73045048825607,
+     "nights_with_walks": 5
+    },
+    "overbook_model": {
+     "revenue": 3356973.6920780158,
+     "walked": 319.0,
+     "occupancy": 0.9260379048738837,
+     "refused": 2019,
+     "revenue_per_night_sold": 101.48353009698043,
+     "nights_with_walks": 97,
+     "gain": [
+      1.4782907084048835,
+      0.6669655302743727,
+      2.3840094024990743
+     ]
+    },
+    "network": {
+     "revenue": 3526454.8559396155,
+     "walked": 160.0,
+     "occupancy": 0.9195711206293218,
+     "refused": 2079,
+     "revenue_per_night_sold": 107.35676010532195,
+     "nights_with_walks": 66,
+     "gain": [
+      6.601553621228029,
+      5.258778005567878,
+      8.045947512157955
+     ]
+    }
+   }
+  },
+  {
+   "hotel": "Resort Hotel",
+   "x": 3,
+   "walk": 1.0,
+   "policies": {
+    "no_overbooking": {
+     "revenue": 3301158.8899482084,
+     "walked": 6.0,
+     "occupancy": 0.9097169732090367,
+     "refused": 1922,
+     "revenue_per_night_sold": 101.58662265965683,
+     "nights_with_walks": 6
+    },
+    "overbook_model": {
+     "revenue": 3356948.372551233,
+     "walked": 320.0,
+     "occupancy": 0.9263458469807676,
+     "refused": 2029,
+     "revenue_per_night_sold": 101.44902908888585,
+     "nights_with_walks": 100,
+     "gain": [
+      1.6899968908766994,
+      0.8221276603454308,
+      2.6573272787918385
+     ]
+    },
+    "network": {
+     "revenue": 3524678.326207972,
+     "walked": 155.0,
+     "occupancy": 0.9192631785224378,
+     "refused": 2082,
+     "revenue_per_night_sold": 107.33862186582124,
+     "nights_with_walks": 66,
+     "gain": [
+      6.770938440447827,
+      5.309527446898884,
+      8.293695632224118
+     ]
+    }
+   }
+  },
+  {
+   "hotel": "Resort Hotel",
+   "x": 4,
+   "walk": 1.0,
+   "policies": {
+    "no_overbooking": {
+     "revenue": 3304884.756772532,
+     "walked": 6.0,
+     "occupancy": 0.9105008258447412,
+     "refused": 1941,
+     "revenue_per_night_sold": 101.6137239199524,
+     "nights_with_walks": 6
+    },
+    "overbook_model": {
+     "revenue": 3354784.0797335166,
+     "walked": 317.0,
+     "occupancy": 0.9259259259259259,
+     "refused": 2031,
+     "revenue_per_night_sold": 101.42960180600201,
+     "nights_with_walks": 98,
+     "gain": [
+      1.5098657482300437,
+      0.69830782441825,
+      2.4197312221076217
+     ]
+    },
+    "network": {
+     "revenue": 3525434.527080154,
+     "walked": 166.0,
+     "occupancy": 0.9195431258923323,
+     "refused": 2078,
+     "revenue_per_night_sold": 107.32896541785107,
+     "nights_with_walks": 68,
+     "gain": [
+      6.67344813932349,
+      5.343756904327984,
+      8.110271438951285
+     ]
+    }
+   }
+  }
+ ],
+ "independent": [
+  {
+   "hotel": "City Hotel",
+   "x": 0.9,
+   "walk": 1.0,
+   "policies": {
+    "no_overbooking": {
+     "revenue": 5118212.720000001,
+     "walked": 0.0,
+     "occupancy": 0.9028643605101251,
+     "refused": 1508,
+     "revenue_per_night_sold": 115.48835055733564,
+     "nights_with_walks": 0
+    },
+    "overbook_model": {
+     "revenue": 5190664.871386472,
+     "walked": 669.0,
+     "occupancy": 0.9233997473821457,
+     "refused": 1066,
+     "revenue_per_night_sold": 114.51848544734749,
+     "nights_with_walks": 134,
+     "gain": [
+      1.4155752281134415,
+      0.7991411195784243,
+      1.9921141115676784
+     ]
+    },
+    "network": {
+     "revenue": 5279087.170168607,
+     "walked": 197.0,
+     "occupancy": 0.9140284398810251,
+     "refused": 1755,
+     "revenue_per_night_sold": 117.66342375448238,
+     "nights_with_walks": 62,
+     "gain": [
+      3.143176318951557,
+      2.460706900713201,
+      3.7582799395999147
+     ]
+    }
+   }
+  },
+  {
+   "hotel": "City Hotel",
+   "x": 0.8,
+   "walk": 1.0,
+   "policies": {
+    "no_overbooking": {
+     "revenue": 4579613.890000001,
+     "walked": 0.0,
+     "occupancy": 0.9174211248285322,
+     "refused": 3268,
+     "revenue_per_night_sold": 114.12514678030304,
+     "nights_with_walks": 0
+    },
+    "overbook_model": {
+     "revenue": 4595970.392369237,
+     "walked": 1128.0,
+     "occupancy": 0.9431184270690444,
+     "refused": 2805,
+     "revenue_per_night_sold": 111.41206226047795,
+     "nights_with_walks": 160,
+     "gain": [
+      0.3571589824406862,
+      -0.5322748406595701,
+      1.306794526606216
+     ]
+    },
+    "network": {
+     "revenue": 4849793.691350319,
+     "walked": 407.0,
+     "occupancy": 0.938660265203475,
+     "refused": 3597,
+     "revenue_per_night_sold": 118.1234306293767,
+     "nights_with_walks": 107,
+     "gain": [
+      5.89961965877257,
+      4.832979836766465,
+      6.889296541078523
+     ]
+    }
+   }
+  },
+  {
+   "hotel": "City Hotel",
+   "x": 0.7,
+   "walk": 1.0,
+   "policies": {
+    "no_overbooking": {
+     "revenue": 4045520.527348175,
+     "walked": 3.0,
+     "occupancy": 0.9302234724175653,
+     "refused": 5069,
+     "revenue_per_night_sold": 113.27230931956251,
+     "nights_with_walks": 3
+    },
+    "overbook_model": {
+     "revenue": 3991912.912958609,
+     "walked": 1318.0,
+     "occupancy": 0.9585872792623847,
+     "refused": 4845,
+     "revenue_per_night_sold": 108.46410479726684,
+     "nights_with_walks": 171,
+     "gain": [
+      -1.3251104283657167,
+      -2.4347507738969556,
+      -0.16575624379609036
+     ]
+    },
+    "network": {
+     "revenue": 4381483.378670366,
+     "walked": 518.0,
+     "occupancy": 0.9563733916757827,
+     "refused": 5626,
+     "revenue_per_night_sold": 119.32469235737263,
+     "nights_with_walks": 127,
+     "gain": [
+      8.304564247073865,
+      6.759068941717495,
+      9.762057442524062
+     ]
+    }
+   }
+  },
+  {
+   "hotel": "Resort Hotel",
+   "x": 0.9,
+   "walk": 1.0,
+   "policies": {
+    "no_overbooking": {
+     "revenue": 3747835.2555284696,
+     "walked": 1.0,
+     "occupancy": 0.8902523674946701,
+     "refused": 782,
+     "revenue_per_night_sold": 104.36454722866168,
+     "nights_with_walks": 1
+    },
+    "overbook_model": {
+     "revenue": 3822128.7030000035,
+     "walked": 137.0,
+     "occupancy": 0.9031930189895384,
+     "refused": 795,
+     "revenue_per_night_sold": 104.9084265089343,
+     "nights_with_walks": 63,
+     "gain": [
+      1.982302913713796,
+      1.4655279372680374,
+      2.5018709330480773
+     ]
+    },
+    "network": {
+     "revenue": 3875050.9593211254,
+     "walked": 63.0,
+     "occupancy": 0.8955575387971639,
+     "refused": 996,
+     "revenue_per_night_sold": 107.26784662480624,
+     "nights_with_walks": 36,
+     "gain": [
+      3.394378224202854,
+      2.6462575536275317,
+      4.1590756158309885
+     ]
+    }
+   }
+  },
+  {
+   "hotel": "Resort Hotel",
+   "x": 0.8,
+   "walk": 1.0,
+   "policies": {
+    "no_overbooking": {
+     "revenue": 3303006.8259789855,
+     "walked": 4.0,
+     "occupancy": 0.9086811679404272,
+     "refused": 1806,
+     "revenue_per_night_sold": 101.75935259801551,
+     "nights_with_walks": 4
+    },
+    "overbook_model": {
+     "revenue": 3341018.0440768655,
+     "walked": 273.0,
+     "occupancy": 0.9256179838190419,
+     "refused": 2005,
+     "revenue_per_night_sold": 101.04700109112224,
+     "nights_with_walks": 87,
+     "gain": [
+      1.150806525705983,
+      0.2920804461216736,
+      2.1190127668803505
+     ]
+    },
+    "network": {
+     "revenue": 3523530.626403426,
+     "walked": 127.0,
+     "occupancy": 0.9190392206265222,
+     "refused": 2065,
+     "revenue_per_night_sold": 107.32981895285954,
+     "nights_with_walks": 54,
+     "gain": [
+      6.676456091158056,
+      5.24593015723701,
+      8.197302191497231
+     ]
+    }
+   }
+  },
+  {
+   "hotel": "Resort Hotel",
+   "x": 0.7,
+   "walk": 1.0,
+   "policies": {
+    "no_overbooking": {
+     "revenue": 2901103.495296849,
+     "walked": 8.0,
+     "occupancy": 0.9232781446390405,
+     "refused": 2748,
+     "revenue_per_night_sold": 100.2385286191987,
+     "nights_with_walks": 8
+    },
+    "overbook_model": {
+     "revenue": 2904394.8690725784,
+     "walked": 352.0,
+     "occupancy": 0.9431524547803617,
+     "refused": 3117,
+     "revenue_per_night_sold": 98.23760761280495,
+     "nights_with_walks": 107,
+     "gain": [
+      0.113452476999365,
+      -0.8446663037824156,
+      1.0737278779966093
+     ]
+    },
+    "network": {
+     "revenue": 3167224.5891638286,
+     "walked": 174.0,
+     "occupancy": 0.9400261588030752,
+     "refused": 3175,
+     "revenue_per_night_sold": 107.48378148993208,
+     "nights_with_walks": 76,
+     "gain": [
+      9.173098936263546,
+      7.22079535988933,
+      11.355477848100884
+     ]
+    }
+   }
+  }
+ ]
+}

@@ -1,0 +1,94 @@
+{
+ "City Hotel": {
+  "bookings": 79330,
+  "cancelled": 0.4057229295348544,
+  "no_show": 0.011546703643010211,
+  "repeated_rows": 25902,
+  "repeated_rows_groups_or_agents": 0.8036445062157362,
+  "ceiling": {
+   "max": 226,
+   "q99": 225,
+   "nights_within_2pct": 127,
+   "nights": 793
+  },
+  "ceiling_without_repeated": {
+   "max": 218,
+   "q99": 212,
+   "nights_within_2pct": 27,
+   "nights": 793
+  },
+  "largest_cancel_day": 1365,
+  "non_refund": {
+   "n": 12868,
+   "cancelled": 0.9981349082996581,
+   "portugal": 0.9886540254895866
+  },
+  "cancel_by_segment": {
+   "Aviation": 0.2194,
+   "Complementary": 0.1181,
+   "Corporate": 0.2147,
+   "Direct": 0.1733,
+   "Groups": 0.6886,
+   "Offline TA/TO": 0.4283,
+   "Online TA": 0.374,
+   "Undefined": 1.0
+  },
+  "cancel_lead_median": 58.0,
+  "cancel_last_week": 0.12023861306157957,
+  "full_books": {
+   "nights": 243,
+   "full": 105,
+   "highest": 234,
+   "empty_rooms": 501.0,
+   "share_of_revenue": 0.010489290873688838
+  }
+ },
+ "Resort Hotel": {
+  "bookings": 40060,
+  "cancelled": 0.2703694458312531,
+  "no_show": 0.007264103844233649,
+  "repeated_rows": 6092,
+  "repeated_rows_groups_or_agents": 0.7194681549573211,
+  "ceiling": {
+   "max": 187,
+   "q99": 184,
+   "nights_within_2pct": 194,
+   "nights": 793
+  },
+  "ceiling_without_repeated": {
+   "max": 184,
+   "q99": 181,
+   "nights_within_2pct": 51,
+   "nights": 793
+  },
+  "largest_cancel_day": 91,
+  "non_refund": {
+   "n": 1719,
+   "cancelled": 0.9598603839441536,
+   "portugal": 0.8458406050029087
+  },
+  "cancel_by_segment": {
+   "Complementary": 0.1642,
+   "Corporate": 0.152,
+   "Direct": 0.1348,
+   "Groups": 0.4239,
+   "Offline TA/TO": 0.1523,
+   "Online TA": 0.3524
+  },
+  "cancel_lead_median": 51.0,
+  "cancel_last_week": 0.11679438648324254,
+  "full_books": {
+   "nights": 243,
+   "full": 78,
+   "highest": 195,
+   "empty_rooms": 223.0,
+   "share_of_revenue": 0.005802154342509237
+  }
+ },
+ "portugal": {
+  "among_cancelled": 0.6222639290882779,
+  "among_stayed": 0.2803262113189474
+ },
+ "parking_cancelled": 0,
+ "parking_n": 7416
+}
